@@ -1,6 +1,6 @@
 <p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="marquee.svg" width="960" alt="Potato Panic! Open the full playtest site"></a></p>
 
-<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 33</b><br><a href="https://calke96861.github.io/Potato-Panic-Releases/"><b>Open the full playtest site →</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
+<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 33</b><br>Published December 28, 2026 at 1:02 AM EST<br><a href="https://calke96861.github.io/Potato-Panic-Releases/"><b>Open the full playtest site →</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
 
 <table>
 <tr>
