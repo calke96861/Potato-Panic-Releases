@@ -33,9 +33,42 @@ Team Pass now lets everyone join from one QR code or share one phone per team. Y
 <p align="center"><img src="games.jpg" width="43%" alt="Two-player games"> <img src="kids.jpg" width="43%" alt="Tater Tots grade selection"></p>
 
 ## Installation
-**Android** — Download the test APK on Android and open it from Downloads. If prompted, allow this browser or file manager to install unknown apps only if you trust the file. Tap Install and turn that permission off afterward. Keep Play Protect on. If an update reports a signature conflict, stop and contact Patrick. Uninstalling can erase scores.
 
-**iPhone** — Save the unsigned IPA to Files. It cannot install by tapping it. Use your existing signing and sideloading setup, such as Signulous, to import, sign and install it on your registered device. A signing service may charge a fee. If you do not already have a setup, wait for the App Store version.
+<details>
+<summary><b>Android · Install the APK</b></summary>
+<p>Most phones can install this build without Developer options. Keep Google Play Protect on.</p>
+<ol>
+<li>Tap <b>Download APK</b> above. Open <b>Potato-Panic.apk</b> from your browser’s downloads or the Files app.</li>
+<li>If Android asks for permission, tap <b>Settings</b>. If you trust this download, enable <b>Allow from this source</b> for the app that opened the APK.</li>
+<li>Go back, tap <b>Install</b>, then <b>Open</b>. If you see a signature conflict, stop and contact Patrick. Uninstalling can erase your scores.</li>
+<li>Turn the permission back off. Search Settings for <b>Install unknown apps</b>, select the same browser or file manager and switch off <b>Allow from this source</b>.</li>
+</ol>
+<p><b>Seeing an unverified developer warning?</b> This is a separate Android protection. You can wait for a verified release. If you choose to continue, review <a href="https://support.google.com/android/answer/17588095?hl=en">Google’s guidance and risks</a> first.</p>
+<ol>
+<li>Open <b>Settings → About phone</b>. On Samsung Galaxy, open <b>Software information</b> next.</li>
+<li>Tap <b>Build number</b> seven times. Enter your device PIN if prompted. Leave USB debugging off.</li>
+<li>Go to <b>Settings → System → Developer options</b> or search Settings for <b>Developer options</b>. If available, <b>Allow apps from unverified developers</b> starts Google’s 24-hour security delay. Choose the temporary option if you proceed and turn it off after testing.</li>
+</ol>
+<p>If Play Protect flags the file as harmful, stop and report it to Patrick. <a href="https://support.google.com/pixelphone/answer/7391672?hl=en">Android install help</a> · <a href="https://developer.android.com/studio/debug/dev-options">Find Build number</a></p>
+</details>
+
+<details>
+<summary><b>iPhone · Sign and install the IPA</b></summary>
+<p>This IPA is unsigned. You’ll need a signing method that supports your iPhone. Signulous is one paid third-party option. You can use your existing signing service or wait for a store release.</p>
+<ol>
+<li>In Safari, tap <b>Download IPA</b>. Find <b>Potato-Panic.ipa</b> in <b>Files → Downloads</b> or Safari’s downloads list.</li>
+<li>If using Signulous, check its <a href="https://www.signulous.com/register">registration terms and fees</a>. Register the iPhone you’ll play on for iOS code signing, then link it in the <a href="https://www.signulous.com/dashboard">signing dashboard</a>. Skip registration if already linked.</li>
+<li>When signing is available, use the custom IPA upload option and select <b>Potato-Panic.ipa</b> from Files. Choose <b>Sign App</b>, wait for signing to finish, then choose <b>Install App</b> and confirm the iOS prompt.</li>
+<li>Open Potato Panic from your Home Screen or App Library. If it opens, you’re ready to play.</li>
+</ol>
+<p><b>Only if iOS says Developer Mode is required</b></p>
+<ol>
+<li>Open <b>Settings → Privacy &amp; Security → Developer Mode</b>. Review Apple’s warning before enabling it.</li>
+<li>Tap <b>Restart</b>. After the phone restarts, unlock it, tap <b>Turn On</b> and enter your passcode if prompted. Reopen Potato Panic.</li>
+</ol>
+<p>Developer Mode reduces device security. Turn it off when you’re done testing. If the setting is missing or the certificate fails, check with your signing provider. Developer Mode cannot fix an invalid signature.</p>
+<p><a href="https://www.signulous.com/sign-apps">Signulous instructions</a> · <a href="https://www.signulous.com/support">Signing support</a> · <a href="https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device">Apple Developer Mode guide</a></p>
+</details>
 
 ## How it started
 I'm Patrick, a retired Marine and the creator of Potato Panic. I started with a tiny M5StickC handheld and a simple question. Could I get everyone in the room shouting guesses at the same time? Ginger and I love learning things together, so we gave our host Patel one more job. After each game, he shares a fact you can take away from the round.
