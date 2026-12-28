@@ -1,12 +1,14 @@
+<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="marquee.svg" width="960" alt="Potato Panic! Open the full playtest site"></a></p>
+
+<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 33</b><br><a href="https://calke96861.github.io/Potato-Panic-Releases/"><b>Open the full playtest site →</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
+
 <table>
 <tr>
+<td width="34%" align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="menu.jpg" width="270" alt="Patel hosting Potato Panic"></a></td>
 <td width="66%" align="center">
-<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="marquee.svg" alt="Potato Panic!" width="900"></a></p>
-<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 33</b></p>
-<p align="center"><b>Give clues. Beat the clock. Pass the phone.</b><br>Two or more players. One phone. Patel hosts.</p>
 <a name="installation"></a>
-<h2 align="center">⭐ Start here · Installation</h2>
-<p align="center">Choose your phone to see the steps before downloading.</p>
+<img src="show/install.svg" width="590" alt="Give clues. Beat the clock. Start here · Installation">
+<p>Choose your phone before downloading.</p>
 <div align="left">
 <details>
 <summary><b>🟡 Android · APK installation guide</b></summary>
@@ -14,7 +16,7 @@
 <ol>
 <li>Tap <b>Download APK</b> below. Open <b>Potato-Panic.apk</b> from your browser’s downloads or the Files app.</li>
 <li>If Android asks for permission, tap <b>Settings</b>. If you trust this download, enable <b>Allow from this source</b> for the app that opened the APK.</li>
-<li>Go back, tap <b>Install</b>, then <b>Open</b>. If you see a signature conflict, stop and contact Patrick. Uninstalling can erase your scores.</li>
+<li>Go back, tap <b>Install</b>, then <b>Open</b>. If you see a signature conflict, stop and use the feedback link below. Uninstalling can erase your scores.</li>
 <li>Turn the permission back off. Search Settings for <b>Install unknown apps</b>, select the same browser or file manager and switch off <b>Allow from this source</b>.</li>
 </ol>
 <p><b>Seeing an unverified developer warning?</b> This is a separate Android protection. You can wait for a verified release. If you choose to continue, review <a href="https://support.google.com/android/answer/17588095?hl=en">Google’s guidance and risks</a> first.</p>
@@ -23,7 +25,7 @@
 <li>Tap <b>Build number</b> seven times. Enter your device PIN if prompted. Leave USB debugging off.</li>
 <li>Go to <b>Settings → System → Developer options</b> or search Settings for <b>Developer options</b>. If available, <b>Allow apps from unverified developers</b> starts Google’s 24-hour security delay. Choose the temporary option if you proceed and turn it off after testing.</li>
 </ol>
-<p>If Play Protect flags the file as harmful, stop and report it to Patrick. <a href="https://support.google.com/pixelphone/answer/7391672?hl=en">Android install help</a> · <a href="https://developer.android.com/studio/debug/dev-options">Find Build number</a></p>
+<p>If Play Protect flags the file as harmful, stop and use the feedback link below. <a href="https://support.google.com/pixelphone/answer/7391672?hl=en">Android install help</a> · <a href="https://developer.android.com/studio/debug/dev-options">Find Build number</a></p>
 </details>
 <details>
 <summary><b>🔵 iPhone · IPA signing and installation guide</b></summary>
@@ -48,20 +50,18 @@
 <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.apk"><img src="android.svg" width="440" alt="Download APK for Android, 70.1 MB"></a><br>
 <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.ipa"><img src="iphone.svg" width="440" alt="Download unsigned IPA for iPhone, 25.3 MB, signing required"></a>
 </p>
-<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><b>Visit the playtest site</b></a> · <a href="#try-a-clue">Try a clue</a> · <a href="#playtest-feedback">Feedback</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></p>
-</td>
-<td width="34%" align="center">
-<a href="menu.jpg"><img src="menu.jpg" width="270" alt="Patel hosting Potato Panic on the main menu"></a>
+<p align="center"><a href="#try-a-clue">Try a clue</a> · <a href="#pick-a-game">Games</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></p>
 </td>
 </tr>
 </table>
 
-## Try a clue
+<a name="patels-fun-facts"></a>
+<a href="https://calke96861.github.io/Potato-Panic-Releases/#facts"><img src="show/fact.svg" width="960" alt="Patel’s Fun Facts · What makes popcorn pop? Water inside the kernel turns to steam. Pressure builds until the shell bursts!"></a>
 
-> **Patel’s warm-up**  
-> “I’ve got four corners, I hug a mattress, and nobody knows how to fold me.”
+After every match, Patel shares a Fun Fact, even offline. Read it together or tap Rematch to get right back in.
 
-Say your guess out loud, then check your answer.
+<a name="try-a-clue"></a>
+<img src="show/clue.svg" width="960" alt="Patel’s warm-up. I’ve got four corners, I hug a mattress, and nobody knows how to fold me.">
 
 <details>
 <summary><b>Reveal answer</b></summary>
@@ -76,9 +76,13 @@ Team Pass now lets everyone join from one QR code or share one phone per team. Y
 
 ## Pick a game
 
-- **Beat the Clock** — Two players, 60 seconds each. Give clues and guess before your time runs out.
-- **Perfect Pair** — Share 90 seconds and switch roles after every correct guess.
-- **Team Pass** — Split four or more players into two teams. Each team gets 75 seconds.
+<img src="show/games.svg" width="960" alt="Beat the Clock · 2 players, 60 seconds each. Perfect Pair · 2 players, share 90 seconds and switch roles after each correct guess. Team Pass · 4 or more players, 75 seconds per team.">
+
+**🌎 Potluck**  Mix Everyday Life, Entertainment & Fun, Around the World and Science & Discovery in one game.
+
+**🌱 Tater Tots**  Pick a grade and topic in Tater Tots, or choose Brain Mix for a surprise from any of that grade’s three topics.
+
+**📺 Game night on TV**  Put the scores and clocks on a compatible TV while the clue stays on your phone. Playing with a crowd? Team Pass lets everyone join with one QR code.
 
 <p align="center"><img src="games.jpg" width="43%" alt="Two-player games"> <img src="kids.jpg" width="43%" alt="Tater Tots grade selection"></p>
 
@@ -89,6 +93,6 @@ I'm Patrick, a retired Marine and the creator of Potato Panic. I started with a 
 
 **[Report a bug or suggest an improvement →](https://github.com/calke96861/Potato-Panic-Releases/issues/new?title=%5BPlaytest%5D%20&body=Please%20leave%20out%20names%2C%20photos%2C%20pairing%20codes%20and%20private%20details.%0A%0AGame%20mode%20and%20build%20number%0A%0APhone%20model%20and%20OS%20version%0A%0AWhat%20I%20tried%0A%0AWhat%20I%20expected%0A%0AWhat%20happened%20or%20what%20I%20would%20change%0A)**
 
-GitHub reports are public and require sign-in. For private feedback, reply to your playtest invitation. Include your phone model, OS version and what happened. Leave out names, photos and pairing codes.
+GitHub feedback is public and requires a GitHub account. Include your phone model, OS version and what happened. Leave out names, photos and pairing codes.
 
 Explosive Designs LLC
