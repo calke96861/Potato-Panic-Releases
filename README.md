@@ -1,6 +1,6 @@
 <p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="marquee.svg" width="960" alt="Potato Panic! Open the full playtest site"></a></p>
 
-<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 33</b><br>Published December 28, 2026 at 1:02 AM EST<br><a href="https://calke96861.github.io/Potato-Panic-Releases/"><b>Open the full playtest site →</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
+<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 34</b><br>Published December 28, 2026 at 5:19 AM EST<br><a href="https://calke96861.github.io/Potato-Panic-Releases/"><b>Open the full playtest site →</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
 
 <table>
 <tr>
@@ -47,8 +47,8 @@
 </div>
 <br>
 <p align="center">
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.apk"><img src="android.svg" width="440" alt="Download APK for Android, 70.1 MB"></a><br>
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.ipa"><img src="iphone.svg" width="440" alt="Download unsigned IPA for iPhone, 25.3 MB, signing required"></a>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build34/Potato-Panic.apk"><img src="android.svg" width="440" alt="Download APK for Android, 77.8 MB"></a><br>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build34/Potato-Panic.ipa"><img src="iphone.svg" width="440" alt="Download unsigned IPA for iPhone, 33.0 MB, signing required"></a>
 </p>
 <p align="center"><a href="#try-a-clue">Try a clue</a> · <a href="#pick-a-game">Games</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></p>
 </td>
@@ -78,9 +78,9 @@ After every match, Patel shares a Fun Fact, even offline. Read it together or ta
 
 [Try more clues on the playtest site →](https://calke96861.github.io/Potato-Panic-Releases/#clue)
 
-## What's new in build 33
+## What's new in build 34
 
-Team Pass now lets everyone join from one QR code or share one phone per team. You can still pass a single phone around the room.
+Patel rises into the spotlight with the Showtime theme. His new greeting has 300 frames, and 64 extra poses make his reactions smoother on your phone. The sunset stage now extends to the TV and QR remotes. All three games keep their familiar rules and timers.
 
 ## Pick a game
 
