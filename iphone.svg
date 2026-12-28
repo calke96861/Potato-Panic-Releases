@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="132" viewBox="0 0 560 132" role="img"><title>Download IPA — iPhone  •  25.3 MB  •  Signing required</title>
+<defs>
+<linearGradient id="face" x2="0" y2="1"><stop stop-color="white"/><stop offset=".09" stop-color="#bcffff"/><stop offset=".6" stop-color="#38e8fb"/><stop offset="1" stop-color="#18bddc"/></linearGradient>
+<linearGradient id="rim" x2="0" y2="1"><stop stop-color="#bcffff"/><stop offset=".55" stop-color="#38e8fb"/><stop offset="1" stop-color="#037d9c"/></linearGradient>
+</defs>
+<rect x="2" y="2" width="556" height="128" rx="64" fill="#0b0920" stroke="#080817" stroke-width="3"/>
+<rect x="7" y="6" width="546" height="118" rx="59" fill="url(#rim)"/>
+<rect x="10" y="9" width="540" height="108" rx="54" fill="url(#face)" stroke="#170f29" stroke-width="5"/>
+<circle cx="68" cy="63" r="39" fill="#101631" stroke="#037d9c" stroke-width="3"/>
+<path d="M68 42V69M55 57L68 70L81 57M50 75V82H86V75" fill="none" stroke="#bcffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#15122b" stroke="#15122b" stroke-width="1"><g transform="translate(134 30) scale(0.9786666666666667 0.975) skewX(-5)" fill-rule="evenodd" stroke-linejoin="round"><path transform="translate(0 0)" d="M0 0H14Q30 0 30 20T14 40H0ZM10 9V31H13Q20 31 20 20T13 9Z"/><path transform="translate(33 0)" d="M15 0Q30 0 30 20T15 40T0 20T15 0M15 9Q10 9 10 20T15 31T20 20T15 9"/><path transform="translate(66 0)" d="M0 0H10L12 24L17 0H25L29 24L32 0H42L35 40H24L21 21L17 40H6Z"/><path transform="translate(111 0)" d="M0 40V0H10L21 21V0H30V40H20L9 19V40Z"/><path transform="translate(144 0)" d="M0 0H10V30H25V40H0Z"/><path transform="translate(172 0)" d="M15 0Q30 0 30 20T15 40T0 20T15 0M15 9Q10 9 10 20T15 31T20 20T15 9"/><path transform="translate(205 0)" d="M0 40L11 0H24L35 40H24L22 32H12L10 40ZM14 24H20L17 11Z"/><path transform="translate(243 0)" d="M0 0H14Q30 0 30 20T14 40H0ZM10 9V31H13Q20 31 20 20T13 9Z"/><path transform="translate(293 0)" d="M0 0H11V40H0Z"/><path transform="translate(307 0)" d="M0 0H16Q30 0 30 14T16 28H10V40H0ZM10 9V19H15Q20 19 20 14T15 9Z"/><path transform="translate(340 0)" d="M0 40L11 0H24L35 40H24L22 32H12L10 40ZM14 24H20L17 11Z"/></g></g>
+<text x="316" y="96" fill="#10112b" font-family="Arial, sans-serif" font-weight="bold" font-size="22" text-anchor="middle">iPhone  •  25.3 MB  •  Signing required</text></svg>
