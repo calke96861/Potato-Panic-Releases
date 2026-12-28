@@ -73,6 +73,33 @@ details ol{padding:0 22px 0 48px}
 details li{margin:12px 0;padding-left:4px}
 details li::marker{color:var(--tint);font-weight:bold}
 details p>b:first-child{color:var(--tint)}
+
+.jump{display:flex;justify-content:center;align-items:center;gap:0 1.15rem;flex-wrap:wrap;font-size:.94rem;font-weight:750}
+.jump a{padding:.55rem 0}
+#clue,#modes,#feedback{scroll-margin-top:20px}
+#clue{position:relative;background:radial-gradient(ellipse at top,#492b63,transparent 78%),linear-gradient(105deg,#201435,#102134);border:2px solid #f9bf56;border-radius:26px;box-shadow:inset 0 0 0 5px #100d22,0 10px 30px #06051866;padding:32px 5%;text-align:center;margin-top:12px}
+#clue:before,#clue:after{content:"";position:absolute;left:8%;right:8%;height:8px;background:radial-gradient(circle,#fff3b2 2px,transparent 3px) center/22px 8px;filter:drop-shadow(0 0 4px #fe942e)}
+#clue:before{top:12px}#clue:after{bottom:12px}
+#clue h2{font-size:.92rem;letter-spacing:.14em;text-transform:uppercase;color:#89f5fe}
+#clue blockquote{font-size:clamp(1.38rem,3.5vw,2.1rem);font-weight:850;line-height:1.22;max-width:35ch;margin:16px auto;color:#fff5db;letter-spacing:-.025em}
+#clue>p{color:#e6dcef;font-size:.96rem}
+#clue details{margin:18px auto 0;max-width:340px;border:0;text-align:center;background:transparent;overflow:visible}
+#clue summary,#another,.report{display:inline-block;list-style:none;padding:12px 24px;color:#161026;font:900 1rem/1.25 system-ui,sans-serif;border-radius:36px;border:3px solid #120f22;background:linear-gradient(#ffed94,#ffb333);box-shadow:0 3px 0 #a54c19;cursor:pointer;text-decoration:none}
+#clue summary::-webkit-details-marker{display:none}
+#clue details[open] summary{display:list-item;list-style:none;margin:auto;width:fit-content}
+#clue details[open] summary span{display:none}
+#clue details[open] summary:after{content:"Hide answer"}
+#clue details p{font-size:1.55rem;font-weight:850;color:#fff0aa;margin:14px 0 6px}
+#another,.report{margin-top:16px;background:linear-gradient(#bcffff,#34d3ed);box-shadow:0 3px 0 #06768a}
+#another[hidden]{display:none}
+#another:focus-visible,#clue summary:focus-visible{outline:3px solid white;outline-offset:5px}
+.games article{--accent:#ffd566;border-top:4px solid var(--accent);background:linear-gradient(#28213f,#181327);padding:20px;border-radius:16px;box-shadow:0 10px 16px #08041855}
+.games article:nth-child(2){--accent:#82efff}.games article:last-child{--accent:#88f6ac}
+.games small{font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:8px}
+.games h3{font-size:1.4rem}
+#feedback{border-left:4px solid #78f3ff;padding:18px 22px;background:#201b37;border-radius:16px}
+#feedback p{margin-top:18px;color:#e3dcf5}
+@media(max-width:480px){.jump{gap:0 14px}.jump a{font-size:.87rem}.games{gap:12px}}
 </style></head>
 <body><main>
 <header>
@@ -126,14 +153,40 @@ details p>b:first-child{color:var(--tint)}
 <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.apk"><img src="android.svg" alt="Download APK for Android, 70.1 MB"></a>
 <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.ipa"><img src="iphone.svg" alt="Download unsigned IPA for iPhone, 25.3 MB, signing required"></a>
 </nav>
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases">All releases</a>
+<div class="jump"><a href="#clue">Try a clue</a><a href="#modes">Games</a><a href="#feedback">Feedback</a><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></div>
 </div></div></header>
+<section id="clue" aria-labelledby="round">
+<h2 id="round">Patel’s warm-up</h2>
+<blockquote aria-live="polite">“I’ve got four corners, I hug a mattress, and nobody knows how to fold me.”</blockquote>
+<p>Say your guess out loud, then check your answer.</p>
+<details><summary><span>Reveal answer</span></summary><p>A fitted sheet</p></details>
+<button id="another" hidden>Next clue →</button>
+</section>
+<script>
+const card=document.getElementById('clue'), reveal=card.querySelector('details'), next=document.getElementById('another');
+const clues=[
+['I’ve got four corners, I hug a mattress, and nobody knows how to fold me.','A fitted sheet'],
+['I’ve got a snooze button. We both know you’re going to hit it again.','An alarm clock'],
+['I live between the couch cushions until someone wants to change the channel.','The remote control'],
+['I’m all eyes, no glasses. Bake me and pass the butter.','A potato'],
+['I’ve got a neck, six strings and a body. Give me a strum.','A guitar']
+];
+let index=0;
+reveal.addEventListener('toggle',()=>{next.hidden=!reveal.open});
+next.addEventListener('click',()=>{
+ index=(index+1)%clues.length;
+ reveal.open=false;
+ card.querySelector('blockquote').textContent='“'+clues[index][0]+'”';
+ reveal.querySelector('p').textContent=clues[index][1];
+ reveal.querySelector('summary').focus({preventScroll:true});
+});
+</script>
 <div class="update"><h2>What's new in build 33</h2><p>Team Pass now lets everyone join from one QR code or share one phone per team. You can still pass a single phone around the room.</p></div>
-<section><h2>Pick a game</h2>
+<section id="modes"><h2>Pick a game</h2>
 <div class="games">
-<article><h3>Beat the Clock</h3>Go head-to-head with 60 seconds each. How many clues can you get through?</article>
-<article><h3>Perfect Pair</h3>Share 90 seconds and swap roles after every correct guess.</article>
-<article><h3>Team Pass</h3>Split four or more players into two teams. Each team gets 75 seconds.</article>
+<article><small>2 players · 60 sec each</small><h3>Beat the Clock</h3>Take turns giving clues. How many can you get through before your clock runs out?</article>
+<article><small>2 players · 90 sec</small><h3>Perfect Pair</h3>Share one clock and swap roles after every correct guess.</article>
+<article><small>4+ players · 75 sec each</small><h3>Team Pass</h3>Split into two teams. Pass the phone or use the team QR code to join.</article>
 </div>
 <div class="gallery">
 <a href="menu.jpg"><img src="menu.jpg" alt="Enlarge the main menu"></a>
@@ -141,4 +194,5 @@ details p>b:first-child{color:var(--tint)}
 <a href="kids.jpg"><img src="kids.jpg" alt="Enlarge the Tater Tots grade selection"></a>
 </div></section>
 
-<section class="story"><h2>From a handheld to game night</h2><p>I'm Patrick, a retired Marine and the creator of Potato Panic. I started with a tiny M5StickC handheld and a simple question. Could I get everyone in the room shouting guesses at the same time? Ginger and I love learning things together, so we gave our host Patel one more job. After each game, he shares a fact you can take away from the round.</p><p>Found a bug? Reply to your playtest invitation with your phone model, OS version, build number and what happened. Leave out personal details and pairing codes.</p><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Browse release notes and downloads</a></section><footer><span>Explosive Designs LLC · Potato Panic</span><a href="#">Back to downloads ↑</a></footer></main></body></html>
+<section class="story"><h2>From a handheld to game night</h2><p>I'm Patrick, a retired Marine and the creator of Potato Panic. I started with a tiny M5StickC handheld and a simple question. Could I get everyone in the room shouting guesses at the same time? Ginger and I love learning things together, so we gave our host Patel one more job. After each game, he shares a fact you can take away from the round.</p><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Browse release notes and downloads</a></section><section id="feedback"><h2>How did game night go?</h2><a class="report" href="https://github.com/calke96861/Potato-Panic-Releases/issues/new?title=%5BPlaytest%5D%20&amp;body=Please%20leave%20out%20names%2C%20photos%2C%20pairing%20codes%20and%20private%20details.%0A%0AGame%20mode%20and%20build%20number%0A%0APhone%20model%20and%20OS%20version%0A%0AWhat%20I%20tried%0A%0AWhat%20I%20expected%0A%0AWhat%20happened%20or%20what%20I%20would%20change%0A">Send feedback on GitHub ↗</a><p>GitHub reports are public and require sign-in. For private feedback, reply to your playtest invitation. Include your phone model, OS version and what happened. Leave out names, photos and pairing codes.</p></section>
+<footer><span>Explosive Designs LLC · Potato Panic</span><a href="#">Back to downloads ↑</a></footer></main></body></html>

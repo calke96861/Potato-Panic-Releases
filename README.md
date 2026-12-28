@@ -48,13 +48,27 @@
 <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.apk"><img src="android.svg" width="440" alt="Download APK for Android, 70.1 MB"></a><br>
 <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.ipa"><img src="iphone.svg" width="440" alt="Download unsigned IPA for iPhone, 25.3 MB, signing required"></a>
 </p>
-<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><b>Visit the playtest site</b></a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases">All releases</a></p>
+<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><b>Visit the playtest site</b></a> · <a href="#try-a-clue">Try a clue</a> · <a href="#playtest-feedback">Feedback</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></p>
 </td>
 <td width="34%" align="center">
 <a href="menu.jpg"><img src="menu.jpg" width="270" alt="Patel hosting Potato Panic on the main menu"></a>
 </td>
 </tr>
 </table>
+
+## Try a clue
+
+> **Patel’s warm-up**  
+> “I’ve got four corners, I hug a mattress, and nobody knows how to fold me.”
+
+Say your guess out loud, then check your answer.
+
+<details>
+<summary><b>Reveal answer</b></summary>
+<p>A fitted sheet</p>
+</details>
+
+[Try more clues on the playtest site →](https://calke96861.github.io/Potato-Panic-Releases/#clue)
 
 ## What's new in build 33
 
@@ -71,6 +85,10 @@ Team Pass now lets everyone join from one QR code or share one phone per team. Y
 ## How it started
 I'm Patrick, a retired Marine and the creator of Potato Panic. I started with a tiny M5StickC handheld and a simple question. Could I get everyone in the room shouting guesses at the same time? Ginger and I love learning things together, so we gave our host Patel one more job. After each game, he shares a fact you can take away from the round.
 
-Found a bug? Reply to your playtest invitation with your phone model, OS version, build number and what happened. Leave out personal details and pairing codes.
+## Playtest feedback
+
+**[Report a bug or suggest an improvement →](https://github.com/calke96861/Potato-Panic-Releases/issues/new?title=%5BPlaytest%5D%20&body=Please%20leave%20out%20names%2C%20photos%2C%20pairing%20codes%20and%20private%20details.%0A%0AGame%20mode%20and%20build%20number%0A%0APhone%20model%20and%20OS%20version%0A%0AWhat%20I%20tried%0A%0AWhat%20I%20expected%0A%0AWhat%20happened%20or%20what%20I%20would%20change%0A)**
+
+GitHub reports are public and require sign-in. For private feedback, reply to your playtest invitation. Include your phone model, OS version and what happened. Leave out names, photos and pairing codes.
 
 Explosive Designs LLC
