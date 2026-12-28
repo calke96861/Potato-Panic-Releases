@@ -104,3 +104,5 @@ GitHub feedback is public and requires a GitHub account. Include your phone mode
 ---
 
 <p align="center"><img src="show/explosive-designs.png" width="164" height="164" alt="Explosive Designs LLC"></p>
+
+<p align="center">Also from Explosive Designs<br><a href="https://calke96861.github.io/LegalCrime2027-Releases/">Legal Crime 2027 · Strategy playtest ↗</a></p>
