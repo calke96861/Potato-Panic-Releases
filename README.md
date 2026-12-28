@@ -1,7 +1,10 @@
-<h1 align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="marquee.svg" alt="Potato Panic!" width="900"></a></h1>
+<table>
+<tr>
+<td width="66%" align="center">
+<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="marquee.svg" alt="Potato Panic!" width="900"></a></p>
 
 <p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 33</b></p>
-<p align="center"><b>Give clues. Beat the clock. Pass the phone.</b><br>Bring two or more players and one phone. Patel will host.</p>
+<p align="center"><b>Give clues. Beat the clock. Pass the phone.</b><br>Challenge a friend, race the clock together or split the room into teams. Start with one phone. A TV is optional.</p>
 
 <p align="center">
 <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.apk"><img src="android.svg" width="440" alt="Download APK for Android, 70.1 MB"></a><br>
@@ -9,6 +12,13 @@
 </p>
 
 <p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><b>Visit the playtest site</b></a> · <a href="#installation">How to install</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases">All releases</a></p>
+
+</td>
+<td width="34%" align="center">
+<a href="menu.jpg"><img src="menu.jpg" width="270" alt="Patel hosting Potato Panic on the main menu"></a>
+</td>
+</tr>
+</table>
 
 ## What's new in build 33
 
@@ -20,7 +30,7 @@ Team Pass now lets everyone join from one QR code or share one phone per team. Y
 - **Perfect Pair** — Share 90 seconds and switch roles after every correct guess.
 - **Team Pass** — Split four or more players into two teams. Each team gets 75 seconds.
 
-<p align="center"><img src="menu.jpg" width="30%" alt="Patel at the podium"> <img src="games.jpg" width="30%" alt="Two-player games"> <img src="kids.jpg" width="30%" alt="Tater Tots grade selection"></p>
+<p align="center"><img src="games.jpg" width="43%" alt="Two-player games"> <img src="kids.jpg" width="43%" alt="Tater Tots grade selection"></p>
 
 ## Installation
 **Android** — Download the test APK on Android and open it from Downloads. If prompted, allow this browser or file manager to install unknown apps only if you trust the file. Tap Install and turn that permission off afterward. Keep Play Protect on. If an update reports a signature conflict, stop and contact Patrick. Uninstalling can erase scores.
