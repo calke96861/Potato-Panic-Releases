@@ -43,7 +43,7 @@ section{margin:38px 0}
 h3{font-size:1.22rem;margin-bottom:7px}
 .games article:nth-child(2) h3,#install strong:last-of-type{color:#82efff}
 .games article:last-child h3{color:#88f6ac}
-#install, .story,footer{border-top:1px solid #483751;padding-top:28px}
+.story,footer{border-top:1px solid #483751;padding-top:28px}
 #install strong{display:block;margin:18px 0 4px;letter-spacing:.08em;color:#ffd067}
 .story p{margin:16px 0}
 footer{color:#d5c5de;font-size:.9rem;padding-bottom:24px}
@@ -59,13 +59,16 @@ main{max-width:500px;padding-top:14px}
 .gallery{gap:2%}
 }
 @media(prefers-reduced-motion:reduce){nav a{transition:none}nav a:hover,nav a:active{transform:none}}
-#install{scroll-margin-top:20px}
-#install h2{margin-bottom:20px}
-details{--tint:#ffcf66;background:#201936;border:1px solid #554269;border-radius:18px;margin:14px 0;overflow:hidden}
-details+details{--tint:#81efff}
-summary{padding:18px 20px;cursor:pointer;background:linear-gradient(105deg,#362344,#1e1c39);color:var(--tint);font-size:1.12rem;line-height:1.4}
+#install{scroll-margin-top:18px;margin:14px auto 18px;max-width:460px;border:2px solid #ffd165;background:linear-gradient(130deg,#462048,#191630);border-radius:20px;padding:14px;box-shadow:0 0 22px #ffa13626,inset 0 0 0 3px #100c26}
+#install h2{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;color:#fff4da;font-size:1.35rem}
+#install h2 span{background:linear-gradient(#ffed9d,#ffb332);color:#211129;padding:5px 11px;border-radius:8px;text-transform:uppercase;font-size:.83rem;letter-spacing:.06em;font-weight:950}
+#install>p{font-size:.9rem;margin:8px 0 10px}
+details{--tint:#ffcf66;background:#141025;border:1px solid #a87c43;border-radius:12px;overflow:hidden;text-align:left}
+details+details{--tint:#81efff;border-color:#398095;margin-top:8px}
+summary{padding:12px;cursor:pointer;background:#211933;color:var(--tint);font-size:1rem;line-height:1.4}
+summary:hover,details[open] summary{background:#39274d}
 summary:focus-visible{outline:3px solid white;outline-offset:-5px}
-details p{margin:16px 20px}
+#install details p{margin:16px 18px}
 details ol{padding:0 22px 0 48px}
 details li{margin:12px 0;padding-left:4px}
 details li::marker{color:var(--tint);font-weight:bold}
@@ -80,30 +83,14 @@ details p>b:first-child{color:var(--tint)}
 <div class="pitch">
 <h2>Give clues. Beat the clock.</h2>
 <p>Two or more players. One phone. Patel hosts.</p>
-<nav aria-label="Download the playtest">
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.apk"><img src="android.svg" alt="Download APK for Android, 70.1 MB"></a>
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.ipa"><img src="iphone.svg" alt="Download unsigned IPA for iPhone, 25.3 MB, signing required"></a>
-</nav>
-<a href="#install">How to install</a> &nbsp;·&nbsp; <a href="https://github.com/calke96861/Potato-Panic-Releases/releases">All releases</a>
-</div></div></header>
-<div class="update"><h2>What's new in build 33</h2><p>Team Pass now lets everyone join from one QR code or share one phone per team. You can still pass a single phone around the room.</p></div>
-<section><h2>Pick a game</h2>
-<div class="games">
-<article><h3>Beat the Clock</h3>Go head-to-head with 60 seconds each. How many clues can you get through?</article>
-<article><h3>Perfect Pair</h3>Share 90 seconds and swap roles after every correct guess.</article>
-<article><h3>Team Pass</h3>Split four or more players into two teams. Each team gets 75 seconds.</article>
-</div>
-<div class="gallery">
-<a href="menu.jpg"><img src="menu.jpg" alt="Enlarge the main menu"></a>
-<a href="games.jpg"><img src="games.jpg" alt="Enlarge the two-player game choices"></a>
-<a href="kids.jpg"><img src="kids.jpg" alt="Enlarge the Tater Tots grade selection"></a>
-</div></section>
-<section id="install"><h2>How to install</h2>
+<section id="install" aria-labelledby="guide-title">
+<h2 id="guide-title"><span>Start here</span> Installation</h2>
+<p>Choose your phone to see the steps before downloading.</p>
 <details>
-<summary><b>Android · Install the APK</b></summary>
+<summary><b>Android · APK installation guide</b></summary>
 <p>Most phones can install this build without Developer options. Keep Google Play Protect on.</p>
 <ol>
-<li>Tap <b>Download APK</b> above. Open <b>Potato-Panic.apk</b> from your browser’s downloads or the Files app.</li>
+<li>Tap <b>Download APK</b> below. Open <b>Potato-Panic.apk</b> from your browser’s downloads or the Files app.</li>
 <li>If Android asks for permission, tap <b>Settings</b>. If you trust this download, enable <b>Allow from this source</b> for the app that opened the APK.</li>
 <li>Go back, tap <b>Install</b>, then <b>Open</b>. If you see a signature conflict, stop and contact Patrick. Uninstalling can erase your scores.</li>
 <li>Turn the permission back off. Search Settings for <b>Install unknown apps</b>, select the same browser or file manager and switch off <b>Allow from this source</b>.</li>
@@ -118,10 +105,10 @@ details p>b:first-child{color:var(--tint)}
 </details>
 
 <details>
-<summary><b>iPhone · Sign and install the IPA</b></summary>
+<summary><b>iPhone · IPA signing and installation guide</b></summary>
 <p>This IPA is unsigned. You’ll need a signing method that supports your iPhone. Signulous is one paid third-party option. You can use your existing signing service or wait for a store release.</p>
 <ol>
-<li>In Safari, tap <b>Download IPA</b>. Find <b>Potato-Panic.ipa</b> in <b>Files → Downloads</b> or Safari’s downloads list.</li>
+<li>In Safari, tap <b>Download IPA</b> below. Find <b>Potato-Panic.ipa</b> in <b>Files → Downloads</b> or Safari’s downloads list.</li>
 <li>If using Signulous, check its <a href="https://www.signulous.com/register">registration terms and fees</a>. Register the iPhone you’ll play on for iOS code signing, then link it in the <a href="https://www.signulous.com/dashboard">signing dashboard</a>. Skip registration if already linked.</li>
 <li>When signing is available, use the custom IPA upload option and select <b>Potato-Panic.ipa</b> from Files. Choose <b>Sign App</b>, wait for signing to finish, then choose <b>Install App</b> and confirm the iOS prompt.</li>
 <li>Open Potato Panic from your Home Screen or App Library. If it opens, you’re ready to play.</li>
@@ -135,4 +122,23 @@ details p>b:first-child{color:var(--tint)}
 <p><a href="https://www.signulous.com/sign-apps">Signulous instructions</a> · <a href="https://www.signulous.com/support">Signing support</a> · <a href="https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device">Apple Developer Mode guide</a></p>
 </details>
 </section>
+<nav aria-label="Download the playtest">
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.apk"><img src="android.svg" alt="Download APK for Android, 70.1 MB"></a>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.ipa"><img src="iphone.svg" alt="Download unsigned IPA for iPhone, 25.3 MB, signing required"></a>
+</nav>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases">All releases</a>
+</div></div></header>
+<div class="update"><h2>What's new in build 33</h2><p>Team Pass now lets everyone join from one QR code or share one phone per team. You can still pass a single phone around the room.</p></div>
+<section><h2>Pick a game</h2>
+<div class="games">
+<article><h3>Beat the Clock</h3>Go head-to-head with 60 seconds each. How many clues can you get through?</article>
+<article><h3>Perfect Pair</h3>Share 90 seconds and swap roles after every correct guess.</article>
+<article><h3>Team Pass</h3>Split four or more players into two teams. Each team gets 75 seconds.</article>
+</div>
+<div class="gallery">
+<a href="menu.jpg"><img src="menu.jpg" alt="Enlarge the main menu"></a>
+<a href="games.jpg"><img src="games.jpg" alt="Enlarge the two-player game choices"></a>
+<a href="kids.jpg"><img src="kids.jpg" alt="Enlarge the Tater Tots grade selection"></a>
+</div></section>
+
 <section class="story"><h2>From a handheld to game night</h2><p>I'm Patrick, a retired Marine and the creator of Potato Panic. I started with a tiny M5StickC handheld and a simple question. Could I get everyone in the room shouting guesses at the same time? Ginger and I love learning things together, so we gave our host Patel one more job. After each game, he shares a fact you can take away from the round.</p><p>Found a bug? Reply to your playtest invitation with your phone model, OS version, build number and what happened. Leave out personal details and pairing codes.</p><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Browse release notes and downloads</a></section><footer><span>Explosive Designs LLC · Potato Panic</span><a href="#">Back to downloads ↑</a></footer></main></body></html>
