@@ -105,6 +105,11 @@ details p>b:first-child{color:var(--tint)}
 .extras article{background:linear-gradient(150deg,#3d2245,#111c37)}
 @media(max-width:600px){#facts img{display:none}#facts{background:linear-gradient(135deg,#56224c,#132749);padding:20px;border:2px solid #ffd273;border-radius:20px}#facts:before{content:"🍿 Patel’s Fun Facts";color:#ffdc7a;font-size:1.35rem;font-weight:900}#facts .example{display:block;margin:12px 0;font-weight:700;color:#a5f8ff}}
 @media(min-width:601px){#facts .example{display:none}}
+#play-on-tv{text-align:center;scroll-margin-top:20px}
+#play-on-tv p{max-width:65ch;margin:14px auto}
+#play-on-tv img{height:auto;border-radius:16px;border:2px solid #ffd273;box-shadow:0 12px 32px #0006;margin:22px auto}
+footer{flex-direction:column}
+footer img{width:164px;border-radius:18px}
 </style></head>
 <body><main>
 <header>
@@ -158,8 +163,14 @@ details p>b:first-child{color:var(--tint)}
 <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.apk"><img src="android.svg" alt="Download APK for Android, 70.1 MB"></a>
 <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build33/Potato-Panic.ipa"><img src="iphone.svg" alt="Download unsigned IPA for iPhone, 25.3 MB, signing required"></a>
 </nav>
-<div class="jump"><a href="#clue">Try a clue</a><a href="#facts">Fun Facts</a><a href="#modes">Games</a><a href="#feedback">Feedback</a><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></div>
+<div class="jump"><a href="#play-on-tv">Play on TV</a><a href="#clue">Try a clue</a><a href="#facts">Fun Facts</a><a href="#modes">Games</a><a href="#feedback">Feedback</a><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></div>
 </div></div></header>
+<section id="play-on-tv" aria-labelledby="tv-title">
+<h2 id="tv-title">Play on TV</h2>
+<p>Watch the clocks, follow the score and see who’s up next. Only the clue giver sees the secret word.</p>
+<a href="show/tv-clock.jpg"><img src="show/tv-clock.jpg" width="1440" height="810" alt="Beat the Clock on TV with Patel between Ginger’s running clock and Patrick’s frozen clock"></a>
+<p>Tap <b>Play on TV</b> on the host phone and follow the setup steps. If the TV shows a copy of your phone screen, stop mirroring before you play.</p>
+</section>
 <section id="clue" aria-labelledby="round">
 <h2 id="round">Patel’s warm-up</h2>
 <blockquote aria-live="polite">“I’ve got four corners, I hug a mattress, and nobody knows how to fold me.”</blockquote>
@@ -197,7 +208,7 @@ next.addEventListener('click',()=>{
 <div class="games extras">
 <article><h3>Potluck</h3>Mix Everyday Life, Entertainment &amp; Fun, Around the World and Science &amp; Discovery in one game.</article>
 <article><h3>Tater Tots</h3>Pick a grade and topic in Tater Tots, or choose Brain Mix for a surprise from any of that grade’s three topics.</article>
-<article><h3>Game night on TV</h3>Put the scores and clocks on a compatible TV while the clue stays on your phone. Playing with a crowd? Team Pass lets everyone join with one QR code.</article>
+<article><h3>Team phones</h3>Scan one QR code to join your team, or share one phone per team.</article>
 </div>
 <div class="gallery">
 <a href="menu.jpg"><img src="menu.jpg" alt="Enlarge the main menu"></a>
@@ -206,4 +217,4 @@ next.addEventListener('click',()=>{
 </div></section>
 
 <section class="story"><h2>From a handheld to game night</h2><p>I'm Patrick, a retired Marine and the creator of Potato Panic. I started with a tiny M5StickC handheld and a simple question. Could I get everyone in the room shouting guesses at the same time? Ginger and I love learning things together, so we gave our host Patel one more job. After each game, he shares a fact you can take away from the round.</p><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Browse release notes and downloads</a></section><section id="feedback"><h2>How did game night go?</h2><a class="report" href="https://github.com/calke96861/Potato-Panic-Releases/issues/new?title=%5BPlaytest%5D%20&amp;body=Please%20leave%20out%20names%2C%20photos%2C%20pairing%20codes%20and%20private%20details.%0A%0AGame%20mode%20and%20build%20number%0A%0APhone%20model%20and%20OS%20version%0A%0AWhat%20I%20tried%0A%0AWhat%20I%20expected%0A%0AWhat%20happened%20or%20what%20I%20would%20change%0A">Send feedback on GitHub ↗</a><p>GitHub feedback is public and requires a GitHub account. Include your phone model, OS version and what happened. Leave out names, photos and pairing codes.</p></section>
-<footer><span>Explosive Designs LLC · Potato Panic</span><a href="#">Back to downloads ↑</a></footer></main></body></html>
+<footer><img src="show/explosive-designs.png" width="164" height="164" alt="Explosive Designs LLC"><a href="#">Back to downloads ↑</a></footer></main></body></html>

@@ -1,6 +1,6 @@
 <p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="marquee.svg" width="960" alt="Potato Panic! Open the full playtest site"></a></p>
 
-<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 33</b><br><a href="https://calke96861.github.io/Potato-Panic-Releases/"><b>Open the full playtest site →</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
+<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 33</b><br><a href="https://calke96861.github.io/Potato-Panic-Releases/"><b>Open the full playtest site →</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
 
 <table>
 <tr>
@@ -55,6 +55,14 @@
 </tr>
 </table>
 
+## Play on TV
+
+Watch the clocks, follow the score and see who’s up next. Only the clue giver sees the secret word.
+
+[![Beat the Clock on TV with Patel between Ginger’s running clock and Patrick’s frozen clock](show/tv-clock.jpg)](https://calke96861.github.io/Potato-Panic-Releases/#play-on-tv)
+
+Tap <b>Play on TV</b> on the host phone and follow the setup steps. If the TV shows a copy of your phone screen, stop mirroring before you play.
+
 <a name="patels-fun-facts"></a>
 <a href="https://calke96861.github.io/Potato-Panic-Releases/#facts"><img src="show/fact.svg" width="960" alt="Patel’s Fun Facts · What makes popcorn pop? Water inside the kernel turns to steam. Pressure builds until the shell bursts!"></a>
 
@@ -82,8 +90,6 @@ Team Pass now lets everyone join from one QR code or share one phone per team. Y
 
 **🌱 Tater Tots**  Pick a grade and topic in Tater Tots, or choose Brain Mix for a surprise from any of that grade’s three topics.
 
-**📺 Game night on TV**  Put the scores and clocks on a compatible TV while the clue stays on your phone. Playing with a crowd? Team Pass lets everyone join with one QR code.
-
 <p align="center"><img src="games.jpg" width="43%" alt="Two-player games"> <img src="kids.jpg" width="43%" alt="Tater Tots grade selection"></p>
 
 ## How it started
@@ -95,4 +101,6 @@ I'm Patrick, a retired Marine and the creator of Potato Panic. I started with a 
 
 GitHub feedback is public and requires a GitHub account. Include your phone model, OS version and what happened. Leave out names, photos and pairing codes.
 
-Explosive Designs LLC
+---
+
+<p align="center"><img src="show/explosive-designs.png" width="164" height="164" alt="Explosive Designs LLC"></p>
