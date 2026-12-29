@@ -1,10 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="194" viewBox="0 0 960 194" role="img"><title>EXPLORE LEGAL CRIME 2027 — Strategy game  •  Take on a rival in Little Italy</title>
-<style>
-@keyframes bounce{0%,45%,100%{transform:translateY(20px)}12%{transform:translateY(0px)}23%{transform:translateY(20px)}32%{transform:translateY(12px)}}
-@keyframes nudge{0%,45%,100%{transform:translateX(0)}15%,32%{transform:translateX(10px)}}
-@media (prefers-reduced-motion:no-preference){.banner{animation:bounce 2.6s ease-in-out 1.3s infinite} .arrow{animation:nudge 2.6s ease-in-out 1.3s infinite}}
-</style>
-<g transform="translate(0 20)" class="banner">
+<g transform="translate(0 13)" class="banner">
 <defs><linearGradient id="fill" x2="0%" y2="100%"><stop stop-color="#11654F"/><stop offset="1" stop-color="#06362F"/></linearGradient></defs>
 <rect x="2" y="2" width="956" height="164" rx="16" fill="#092B28" stroke="#FFD692" stroke-width="4"/>
 <rect x="14" y="14" width="932" height="140" rx="9" fill="#11654F"/>

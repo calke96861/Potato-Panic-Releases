@@ -1,10 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="194" viewBox="0 0 960 194" role="img"><title>Visit the game site — Try a clue  •  Meet Patel  •  Explore game modes</title>
-<style>
-@keyframes bounce{0%,45%,100%{transform:translateY(20px)}12%{transform:translateY(0px)}23%{transform:translateY(20px)}32%{transform:translateY(12px)}}
-@keyframes nudge{0%,45%,100%{transform:translateX(0)}15%,32%{transform:translateX(10px)}}
-@media (prefers-reduced-motion:no-preference){.banner{animation:bounce 2.6s ease-in-out infinite} .arrow{animation:nudge 2.6s ease-in-out infinite}}
-</style>
-<g transform="translate(0 20)" class="banner">
+<g transform="translate(0 13)" class="banner">
 <defs><linearGradient id="fill" x2="0%" y2="100%"><stop stop-color="#FFF58A"/><stop offset="1" stop-color="#FFAB21"/></linearGradient></defs>
 <rect x="2" y="2" width="956" height="164" rx="72" fill="#511381" stroke="#77F6FF" stroke-width="4"/>
 <rect x="14" y="14" width="932" height="140" rx="65" fill="#FFF58A"/>

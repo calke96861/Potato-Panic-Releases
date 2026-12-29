@@ -28,11 +28,11 @@ h2,h3{color:#ffda79;font-weight:900;line-height:1.15;letter-spacing:-.035em}
 h2{font-size:clamp(1.55rem,3.2vw,2rem)}
 .pitch p{margin:.4rem 0 .9rem;color:#f0e2f5}
 nav{display:grid;gap:7px;max-width:460px;margin:0 auto .7rem}
-nav a{display:block;position:relative;border-radius:80px;box-shadow:0 7px 16px #0004;transition:transform .15s,filter .15s}
+nav a{display:block;position:relative;border-radius:80px;box-shadow:0 7px 16px #0004;transition:filter .15s}
 nav img{aspect-ratio:560/132}
-nav a:hover{transform:translateY(-3px);filter:brightness(1.07) drop-shadow(0 2px 11px #fba83f55)}
+nav a:hover,nav a:focus-visible{filter:brightness(1.07) drop-shadow(0 2px 11px #fba83f55)}
 nav a:last-child:hover{filter:brightness(1.08) drop-shadow(0 2px 11px #4cdfff66)}
-nav a:active{transform:translateY(3px)}
+nav a:active{filter:brightness(1.1)}
 .pitch>a{font-size:.9rem;font-weight:700}
 .update{background:linear-gradient(110deg,#302042,#1c1a36);border:1px solid #745582;border-left:5px solid #ffbf4f;padding:20px 24px;border-radius:17px}
 .update h2{font-size:1.18rem;margin-bottom:6px}
@@ -110,7 +110,8 @@ details p>b:first-child{color:var(--tint)}
 #play-on-tv img{height:auto;border-radius:16px;border:2px solid #ffd273;box-shadow:0 12px 32px #0006;margin:22px auto}
 footer{flex-direction:column}
 footer img{width:184px;max-width:100%;height:auto}
-.other-game{display:block;width:min(92%,680px);margin:8px auto 16px;line-height:0}.other-game img{display:block;width:100%;height:auto}.other-game:focus-visible{outline:3px solid white;outline-offset:4px}
+.other-game{display:block;width:min(92%,680px);margin:8px auto 16px;line-height:0}.other-game img{display:block;width:100%;height:auto}.other-game:hover img,.other-game:focus-visible img,.other-game:active img{filter:brightness(1.09) drop-shadow(0 0 8px #ffcb6655)}
+.other-game:focus-visible{outline:3px solid white;outline-offset:4px}
 </style></head>
 <body><main>
 <header>
