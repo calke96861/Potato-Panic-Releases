@@ -2,7 +2,8 @@
 
 <p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="visit-game-site-static.svg" width="960" alt="Visit the Potato Panic website — Try a clue, meet Patel and explore game modes"></a><br>
 <a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime-static.svg" width="960" alt="Explore Legal Crime 2027 — Strategy game in Little Italy"></a><br>
-<a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="explore-hold-my-beer.svg" width="960" alt="Explore Hold My Beer — All gas, no brakes!"></a></p>
+<a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="explore-hold-my-beer.svg" width="960" alt="Explore Hold My Beer — All gas, no brakes!"></a><br>
+<a href="https://calke96861.github.io/Potato-Panic-Releases/executive-disorder/"><img src="explore-executive-disorder.svg" width="960" alt="Explore Executive Disorder — Coming soon"></a></p>
 
 <p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 34</b><br>Published December 28, 2026 at 5:19 AM EST</p>
 
