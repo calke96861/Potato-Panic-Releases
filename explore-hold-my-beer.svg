@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 194" width="960" height="194" role="img"><title>Explore Hold My Beer — Backyard stunt challenge</title>
+<defs>
+<linearGradient id="blue" x2="0" y2="1"><stop stop-color="#125787"/><stop offset="1" stop-color="#061e3f"/></linearGradient>
+<path id="star" d="M0-15 4-5 16-5 7 2 10 14 0 7-10 14-7 2-16-5-4-5Z" fill="#fff4d2"/>
+</defs>
+<rect x="4" y="12" width="952" height="170" rx="32" fill="#dc3825" stroke="#ffdb79" stroke-width="6"/>
+<rect x="11" y="19" width="938" height="148" rx="26" fill="url(#blue)" stroke="#fff4d2" stroke-width="5"/>
+<g transform="translate(99 94)" fill="#f93632" stroke="#fff4dd" stroke-width="13"><circle r="54"/><circle r="28"/><circle r="8" stroke="none" fill="#ffe55a"/></g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" font-weight="900">
+<text x="481" y="90" font-style="italic" font-size="49" letter-spacing="-1" fill="#ffd044">EXPLORE HOLD MY BEER</text>
+<text x="480" y="133" font-size="29" fill="#fff5d6">One bathtub. No brakes. Stick the landing!</text>
+</g>
+<circle cx="865" cy="94" r="48" fill="#ffc335"/><path d="M842 94h43m-18-21 21 21-21 21" fill="none" stroke="#102544" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
