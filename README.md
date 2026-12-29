@@ -108,5 +108,5 @@ GitHub feedback is public and requires a GitHub account. Include your phone mode
 
 ---
 
-<p align="center"><img src="show/explosive-designs.png" width="184" height="184" alt="Explosive Designs Game Studio"></p>
+<p align="center"><img src="show/explosive-designs.png" width="184" height="184" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></p>
 
