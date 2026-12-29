@@ -1,7 +1,7 @@
 <p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="marquee.svg" width="960" alt="Potato Panic! Open the full playtest site"></a></p>
 
-<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="visit-game-site.svg" width="960" alt="Visit the Potato Panic website — Try a clue, meet Patel and explore game modes"></a><br>
-<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime.svg" width="960" alt="Explore Legal Crime 2027 — Strategy game in Little Italy"></a></p>
+<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="visit-game-site-static.svg" width="960" alt="Visit the Potato Panic website — Try a clue, meet Patel and explore game modes"></a><br>
+<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime-static.svg" width="960" alt="Explore Legal Crime 2027 — Strategy game in Little Italy"></a></p>
 
 <p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 34</b><br>Published December 28, 2026 at 5:19 AM EST</p>
 
