@@ -145,25 +145,31 @@ footer img{width:184px;max-width:100%;height:auto}
 #media .wide img{height:auto;border-radius:10px}
 @media(max-width:620px){#media .stills{grid-template-columns:repeat(2,1fr)}#media .wide{grid-template-columns:1fr}}
 </style><style>
-nav.edgs-links{box-sizing:border-box;width:min(100%,1160px);margin:22px auto;padding:8px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:5px;background:#091a2c;border:1px solid #41536a;border-radius:12px}
-nav.edgs-links a,nav.edgs-links span{box-sizing:border-box;display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:6px 12px;color:#fffaf1;background:#193048;border-radius:7px;font:700 14px/1.25 system-ui,sans-serif;letter-spacing:normal;text-transform:none;text-decoration:none;text-shadow:none}
-nav.edgs-links span{background:none;color:#ffb35d;text-transform:uppercase;font-size:12px;letter-spacing:.09em}
-nav.edgs-links a:first-of-type{color:#091a2c;background:#ffad56}
-nav.edgs-links a:hover,nav.edgs-links a:focus-visible{background:white;color:#091a2c;outline:2px solid #ffad56}
-@media(max-width:620px){nav.edgs-links a{flex:1 1 42%;font-size:13px;padding:5px}nav.edgs-links span{width:100%;min-height:26px}nav.edgs-links a:first-of-type{flex-basis:100%}}
+nav.edgs-links{--accent:#7cf5ff;width:min(94%,1100px);max-width:100%;margin:clamp(28px,4vw,56px) auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.7vw,22px);text-align:left}
+nav.edgs-links :is(a,div){display:flex;align-items:center;gap:clamp(10px,1.2vw,18px);padding:14px;box-sizing:border-box;min-height:102px;background:#28193f;color:#fff6ef;border:1px solid #654988;border-radius:20px;text-decoration:none;box-shadow:0 4px 0 #0003;text-shadow:none;letter-spacing:normal;text-transform:none}
+nav.edgs-links div{border:0;background:#160d25;border-radius:10px;box-shadow:none;padding:4px 12px;color:#7cf5ff}
+nav.edgs-links img{display:block;width:clamp(56px,5vw,74px);height:auto;aspect-ratio:1;object-fit:cover;flex:none;border-radius:20px}
+nav.edgs-links div img{width:clamp(72px,7vw,96px);object-fit:contain}
+nav.edgs-links strong{font:900 clamp(18px,1.55vw,23px)/1.12 system-ui,sans-serif;letter-spacing:-.025em;text-wrap:balance}
+nav.edgs-links div strong{font-size:clamp(22px,2.2vw,30px)}
+nav.edgs-links em{display:block;font:700 13px/1.25 system-ui;color:var(--accent);margin-top:7px;letter-spacing:normal}
+nav.edgs-links a:is(:hover,:focus-visible){border-color:var(--accent);outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:940px){nav.edgs-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){nav.edgs-links{grid-template-columns:1fr;width:94%;gap:12px}nav.edgs-links :is(a,div){padding:10px 14px;min-height:76px;gap:16px}nav.edgs-links div{justify-content:center;padding:0}nav.edgs-links em{margin-top:4px}}
 </style>
 </head>
 <body><main>
 <header>
 <div class="top"><b>Public playtest</b><span>v1.6.0 &nbsp; / &nbsp; Build 36</span><time datetime="2026-12-30T04:57:48Z">Published Dec 29, 2026 · 11:57 PM EST</time></div>
 <h1><img src="marquee.svg" width="960" style="height:auto;aspect-ratio:960/186" alt="Potato Panic!"></h1>
-<nav class="edgs-links" aria-label="More studio games"><span>More games</span>
-<a href="https://calke96861.github.io/Core-Rush-Releases/">Core Rush · Coming soon</a>
-<a href="https://calke96861.github.io/Back-It-Up-Releases/">Back It Up! · In development</a>
-<a href="https://calke96861.github.io/Hold-My-Beer-Releases/">Hold My Beer</a>
+<nav class="edgs-links" aria-label="More studio games">
+<div><img src="https://calke96861.github.io/Back-It-Up-Releases/edgs.png" alt="Explosive Designs Game Studio"><strong>More games</strong></div>
+<a href="https://calke96861.github.io/Core-Rush-Releases/"><img src="https://calke96861.github.io/Core-Rush-Releases/01-Powder-Pass.jpg" alt="" loading="lazy" style="object-position:center 70%"><strong>Core Rush<em>Coming soon</em></strong></a>
+<a href="https://calke96861.github.io/Back-It-Up-Releases/"><img src="https://calke96861.github.io/Back-It-Up-Releases/marina.png" alt="" loading="lazy" style="object-position:center 50%"><strong>Back It Up!<em>In development</em></strong></a>
+<a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="https://calke96861.github.io/Hold-My-Beer-Releases/Buck-Airborne.jpg" alt="" loading="lazy" style="object-position:center 50%"><strong>Hold My Beer<em>Backyard stunts</em></strong></a>
 
-<a href="https://calke96861.github.io/Executive-Disorder-Releases/">Executive Disorder</a>
-<a href="https://calke96861.github.io/LegalCrime2027-Releases/">Legal Crime 2027</a>
+<a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="https://calke96861.github.io/Executive-Disorder-Releases/scene-3.jpg" alt="" loading="lazy" style="object-position:center 40%"><strong>Executive Disorder<em>Political satire</em></strong></a>
+<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="https://calke96861.github.io/LegalCrime2027-Releases/art/AppIcon05.png" alt="" loading="lazy" style="object-position:center 50%"><strong>Legal Crime 2027<em>Turn-based strategy</em></strong></a>
 </nav>
 <div class="stage">
 <div class="patel"><img src="menu.jpg" alt="Patel waving from his game show podium"></div>
