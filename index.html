@@ -144,15 +144,27 @@ footer img{width:184px;max-width:100%;height:auto}
 #media .wide{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 #media .wide img{height:auto;border-radius:10px}
 @media(max-width:620px){#media .stills{grid-template-columns:repeat(2,1fr)}#media .wide{grid-template-columns:1fr}}
-</style></head>
+</style><style>
+nav.edgs-links{box-sizing:border-box;width:min(100%,1160px);margin:22px auto;padding:8px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:5px;background:#091a2c;border:1px solid #41536a;border-radius:12px}
+nav.edgs-links a,nav.edgs-links span{box-sizing:border-box;display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:6px 12px;color:#fffaf1;background:#193048;border-radius:7px;font:700 14px/1.25 system-ui,sans-serif;letter-spacing:normal;text-transform:none;text-decoration:none;text-shadow:none}
+nav.edgs-links span{background:none;color:#ffb35d;text-transform:uppercase;font-size:12px;letter-spacing:.09em}
+nav.edgs-links a:first-of-type{color:#091a2c;background:#ffad56}
+nav.edgs-links a:hover,nav.edgs-links a:focus-visible{background:white;color:#091a2c;outline:2px solid #ffad56}
+@media(max-width:620px){nav.edgs-links a{flex:1 1 42%;font-size:13px;padding:5px}nav.edgs-links span{width:100%;min-height:26px}nav.edgs-links a:first-of-type{flex-basis:100%}}
+</style>
+</head>
 <body><main>
 <header>
 <div class="top"><b>Public playtest</b><span>v1.6.0 &nbsp; / &nbsp; Build 36</span><time datetime="2026-12-30T04:57:48Z">Published Dec 29, 2026 · 11:57 PM EST</time></div>
 <h1><img src="marquee.svg" width="960" style="height:auto;aspect-ratio:960/186" alt="Potato Panic!"></h1>
-<a class="other-game" href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime-static.svg" width="960" alt="Explore Legal Crime 2027 — Strategy game in Little Italy"></a>
-<a class="other-game" href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="explore-hold-my-beer.svg" width="960" alt="Explore Hold My Beer — Backyard stunt challenge"></a>
-<a class="other-game" href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="explore-executive-disorder.svg" width="960" alt="Explore Executive Disorder — Coming soon"></a>
-<a class="other-game" href="https://calke96861.github.io/Back-It-Up-Releases/"><img src="explore-back-it-up.svg" width="960" style="max-width:100%;height:auto" alt="Explore Back It Up! — Boat ramp comedy in development"></a>
+<nav class="edgs-links" aria-label="More studio games"><span>More games</span>
+<a href="https://calke96861.github.io/Core-Rush-Releases/">Core Rush · Coming soon</a>
+<a href="https://calke96861.github.io/Back-It-Up-Releases/">Back It Up! · In development</a>
+<a href="https://calke96861.github.io/Hold-My-Beer-Releases/">Hold My Beer</a>
+
+<a href="https://calke96861.github.io/Executive-Disorder-Releases/">Executive Disorder</a>
+<a href="https://calke96861.github.io/LegalCrime2027-Releases/">Legal Crime 2027</a>
+</nav>
 <div class="stage">
 <div class="patel"><img src="menu.jpg" alt="Patel waving from his game show podium"></div>
 <div class="pitch">
