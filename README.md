@@ -10,7 +10,7 @@
 <a href="https://calke96861.github.io/Core-Rush-Releases/"><img width="143" src="games/Core-Rush-Releases.svg" alt="Core Rush"></a>
 </p>
 
-<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 36</b><br>Published December 29, 2026 at 11:57 PM EST</p>
+<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 38</b><br>Published Dec 30, 2026 · 12:03 PM EST</p>
 
 <p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/#media"><b>Videos</b></a> · <a href="#tater-bowl"><b>New · Tater Bowl</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
 
@@ -55,13 +55,25 @@
 </div>
 
 <p align="center">
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build38/Potato-Panic.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build38/Potato-Panic.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
 </p>
 
 <p align="center"><a href="#try-a-clue">Try a clue</a> · <a href="#pick-a-game">Games</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></p>
 
+## Game Night Lobby
+
+Open <b>Party Games → Game Night Lobby</b>. Up to eight players can scan one QR code on the same Wi-Fi. Switch games without reconnecting, then see who won the night.
+
+<p align="center"><a href="show/build38/Host.png"><img width="28%" src="show/build38/Host.png" alt="Choose a game"></a> <a href="show/build38/Recovery.png"><img width="28%" src="show/build38/Recovery.png" alt="Replace a phone"></a> <a href="show/build38/Ceremony.png"><img width="28%" src="show/build38/Ceremony.png" alt="Championship"></a></p>
+
+Lost a phone? The host can issue a one-use QR code for 90 seconds so you keep your seat and points. Disconnected screens hide player details. Spectators can reconnect without interrupting a turn.
+
+[Watch the TV demo and Build 38 opening](https://calke96861.github.io/Potato-Panic-Releases/#media)
+
 ## Tater Bowl
+
+Tater Bowl now checks close spellings more carefully. If the host takes a call, the timer pauses. Keep the same tab open to resume your answer.
 
 **1–8 players · Five questions · 20 seconds to answer**
 
@@ -71,32 +83,11 @@ Choose **Party Games → Tater Bowl → Host a room**. Everyone sees the questio
 
 **iPhone host and Android guest?** Join the same trusted Wi-Fi. Allow local network access on the iPhone. Scan the host’s QR code on Android, open it in Chrome and tap **Ready**. No guest installation is required. Two automated Chrome guests completed a full quiz. Testing on a physical iPhone and Android pair is still pending.
 
-## Watch Potato Panic
-
-[Play all six previews on the website](https://calke96861.github.io/Potato-Panic-Releases/#media) · [English captions](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Captions-36.zip)
-
-| Video | Time | Download |
-| --- | ---: | --- |
-| [Quick play](https://calke96861.github.io/Potato-Panic-Releases/#watch-social) | 0:30 | [MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Social-36.mp4) |
-| [Game Night](https://calke96861.github.io/Potato-Panic-Releases/#watch-game-night) | 0:44 | [MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Game-Night-36.mp4) |
-| [Studio tour](https://calke96861.github.io/Potato-Panic-Releases/#watch-studio) | 1:09 | [MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Studio-36.mp4) |
-| [On the big screen](https://calke96861.github.io/Potato-Panic-Releases/#watch-tv) | 0:21 | [MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-TV-36.mp4) |
-| [Premiere teaser](https://calke96861.github.io/Potato-Panic-Releases/#watch-premiere) | 0:09 | [MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Premiere-36.mp4) |
-| [Showtime opening](https://calke96861.github.io/Potato-Panic-Releases/#watch-opening) | 0:05 | [MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Opening-36.mp4) |
-
-[Original in-game intro](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36.mp4) · [Download 26 full-resolution images](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36-Images.zip)
-
-### Inside Tater Bowl
-
-<a href="show/build36/Bowl.jpg"><img src="show/build36/Bowl.jpg" width="23%" alt="Host phone"></a> <a href="show/build36/Bowl-answer.png"><img src="show/build36/Bowl-answer.png" width="23%" alt="Type an answer"></a> <a href="show/build36/Bowl-reveal.png"><img src="show/build36/Bowl-reveal.png" width="23%" alt="Answer reveal"></a> <a href="show/build36/Bowl-final.png"><img src="show/build36/Bowl-final.png" width="23%" alt="Final scores"></a>
-
-[See the full gallery](https://calke96861.github.io/Potato-Panic-Releases/#media) · [TV answer reveal](show/build36/tv-reveal.jpg) · [Patrick and Ginger’s story](show/build36/about.png)
-
 ## Play on TV
 
 Watch the clocks, follow the score and see who’s up next. Only the clue giver sees the secret word.
 
-[![Beat the Clock on TV with Patel between Ginger’s running clock and Patrick’s frozen clock](show/tv-clock.jpg)](https://calke96861.github.io/Potato-Panic-Releases/#play-on-tv)
+[![Game Night lobby with sample contestants](show/build38/night-lobby.jpg)](https://calke96861.github.io/Potato-Panic-Releases/#play-on-tv)
 
 Tap <b>Play on TV</b> on the host phone and follow the setup steps. If the TV shows a copy of your phone screen, stop mirroring before you play.
 
@@ -115,10 +106,6 @@ After every match, Patel shares a Fun Fact, even offline. Read it together or ta
 
 [Try more clues on the playtest site →](https://calke96861.github.io/Potato-Panic-Releases/#clue)
 
-## What's new in Build 36
-
-Play 25 new quiz questions, discover six more of Patel’s Fun Facts and try the improved handoffs in Perfect Pair and Team Pass.
-
 ## Pick a game
 
 **🏆 [Tater Bowl](#tater-bowl)**  Buzz in, answer and see who wins after five questions.
@@ -129,7 +116,6 @@ Play 25 new quiz questions, discover six more of Patel’s Fun Facts and try the
 
 **🌱 Tater Tots**  Pick a grade and topic in Tater Tots, or choose Brain Mix for a surprise from any of that grade’s three topics.
 
-<p align="center"><img src="games.jpg" width="43%" alt="Two-player games"> <img src="kids.jpg" width="43%" alt="Tater Tots grade selection"></p>
 
 ## How it started
 I'm Patrick, a retired Marine and the creator of Potato Panic. I started with a tiny M5StickC handheld and a simple question. Could I get everyone in the room shouting guesses at the same time? Ginger and I love learning things together, so we gave our host Patel one more job. After each game, he shares a fact you can take away from the round.
