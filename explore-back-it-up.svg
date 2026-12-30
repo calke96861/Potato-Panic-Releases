@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="194" viewBox="0 0 960 194" role="img">
+<title>Explore Back It Up! — Boat ramp driving comedy in development</title>
+<rect x="4" y="14" width="952" height="166" rx="24" stroke="#ffdc90" stroke-width="5" fill="#073b41"/>
+<g transform="translate(28 44)">
+<path d="M0 79V49L33 42 55 12H107L115 46H162V79Z" fill="#70e1c6"/>
+<path d="M47 42L63 19H96L100 42Z" fill="#123f49"/>
+<path d="M0 57H161M160 74H195" stroke="#fff1c9" stroke-width="7"/>
+<path d="M168 34H291L279 65H204Z" fill="#ff684d"/><path d="M169 33H291L279 43H180Z M200 28L218 8H245L254 28Z" fill="#fff1c9"/>
+<path d="M192 74H288" stroke="#ffde95" stroke-width="6"/>
+<g fill="#12343b" stroke="#fff1c9" stroke-width="7"><circle cx="31" cy="80" r="17"/><circle cx="129" cy="80" r="17"/><circle cx="248" cy="80" r="14"/></g>
+</g>
+<g font-family="Helvetica,Arial,sans-serif" font-weight="bold"><text x="346" y="91" fill="#fff1c9" font-size="43">EXPLORE BACK IT UP!</text><text x="348" y="137" fill="#7ef0d2" font-size="30">Boat ramp comedy • In development</text></g>
+<path d="M888 73l24 24-24 24" fill="none" stroke="#ffdc90" stroke-width="12" stroke-linejoin="round"/>
+</svg>
