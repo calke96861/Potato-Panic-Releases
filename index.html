@@ -112,10 +112,15 @@ footer{flex-direction:column}
 footer img{width:184px;max-width:100%;height:auto}
 .other-game{display:block;width:min(92%,680px);margin:8px auto 16px;line-height:0}.other-game img{display:block;width:100%;height:auto}.other-game:hover img,.other-game:focus-visible img,.other-game:active img{filter:brightness(1.09) drop-shadow(0 0 8px #ffcb6655)}
 .other-game:focus-visible{outline:3px solid white;outline-offset:4px}
+#bowl{scroll-margin-top:16px}
+#bowl p{margin:.8rem 0}
+#bowl .screens{display:grid;grid-template-columns:3.2fr 1fr;align-items:center;gap:2%}
+#bowl img{height:auto;border:1px solid #ffd273;border-radius:12px}
+@media(max-width:560px){#bowl .screens{grid-template-columns:1fr;gap:12px}#bowl .screens a:last-child{width:54%;margin:auto}}
 </style></head>
 <body><main>
 <header>
-<div class="top"><b>Public playtest</b><span>v1.6.0 &nbsp; / &nbsp; Build 34</span><time datetime="2026-12-28T10:19:37Z">Published Dec 28, 2026 · 5:19 AM EST</time></div>
+<div class="top"><b>Public playtest</b><span>v1.6.0 &nbsp; / &nbsp; Build 36</span><time datetime="2026-12-30T04:57:48Z">Published Dec 29, 2026 · 11:57 PM EST</time></div>
 <h1><img src="marquee.svg" width="960" style="height:auto;aspect-ratio:960/186" alt="Potato Panic!"></h1>
 <a class="other-game" href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime-static.svg" width="960" alt="Explore Legal Crime 2027 — Strategy game in Little Italy"></a>
 <a class="other-game" href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="explore-hold-my-beer.svg" width="960" alt="Explore Hold My Beer — Backyard stunt challenge"></a>
@@ -124,7 +129,7 @@ footer img{width:184px;max-width:100%;height:auto}
 <div class="patel"><img src="menu.jpg" alt="Patel waving from his game show podium"></div>
 <div class="pitch">
 <h2>Give clues. Beat the clock.</h2>
-<p>Two or more players. One phone. Patel hosts.</p>
+<p>Share a phone for clues or buzz in from your own. Patel hosts.</p>
 <section id="install" aria-labelledby="guide-title">
 <h2 id="guide-title"><span>Start here</span> Installation</h2>
 <p>Choose your phone to see the steps before downloading.</p>
@@ -165,11 +170,19 @@ footer img{width:184px;max-width:100%;height:auto}
 </details>
 </section>
 <nav aria-label="Download the playtest">
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build34/Potato-Panic.apk"><img src="android.svg" alt="Download APK for Android, 77.8 MB"></a>
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build34/Potato-Panic.ipa"><img src="iphone.svg" alt="Download unsigned IPA for iPhone, 33.0 MB, signing required"></a>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.apk"><img src="android.svg" alt="Download APK for Android, 77.6 MB"></a>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.ipa"><img src="iphone.svg" alt="Download unsigned IPA for iPhone, 32.6 MB, signing required"></a>
 </nav>
-<div class="jump"><a href="#play-on-tv">Play on TV</a><a href="#clue">Try a clue</a><a href="#facts">Fun Facts</a><a href="#modes">Games</a><a href="#feedback">Feedback</a><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></div>
+<div class="jump"><a href="#bowl">New · Tater Bowl</a><a href="#play-on-tv">Play on TV</a><a href="#clue">Try a clue</a><a href="#facts">Fun Facts</a><a href="#modes">Games</a><a href="#feedback">Feedback</a><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></div>
 </div></div></header>
+<section id="bowl" aria-labelledby="bowl-title">
+<h2 id="bowl-title">New in Build 36 · Tater Bowl</h2>
+<p><b>1–8 players · Five questions · 20 seconds to answer</b></p>
+<p>Choose <b>Party Games → Tater Bowl → Host a room</b>. Buzz first to type your answer. A miss gives another player a chance to steal. Each correct answer earns one point. Hosting? Tap <b>Play too</b> to take a seat.</p>
+<div class="screens"><a href="show/bowl-tv.jpg"><img src="show/bowl-tv.jpg" alt="Tater Bowl question, timer and example scoreboard on TV"></a><a href="show/bowl-remote.png"><img src="show/bowl-remote.png" alt="Guest remote with a red buzz button"></a></div>
+<p><b>iPhone host and Android guest?</b> Join the same trusted Wi-Fi. Allow local network access on the iPhone. Scan the QR code on Android, open the link in Chrome and tap <b>Ready</b>. No guest installation is required.</p>
+<p>Two automated Chrome guests completed the quiz. Testing on a physical iPhone and Android pair is still pending.</p>
+</section>
 <section id="play-on-tv" aria-labelledby="tv-title">
 <h2 id="tv-title">Play on TV</h2>
 <p>Watch the clocks, follow the score and see who’s up next. Only the clue giver sees the secret word.</p>
@@ -203,8 +216,8 @@ next.addEventListener('click',()=>{
 });
 </script>
 <section id="facts" aria-label="Patel’s Fun Facts"><img src="show/fact.svg" alt="Patel’s Fun Facts · What makes popcorn pop? Water inside the kernel turns to steam. Pressure builds until the shell bursts!"><span class="example">What makes popcorn pop? Water inside the kernel turns to steam. Pressure builds until the shell bursts!</span><p>After every match, Patel shares a Fun Fact, even offline. Read it together or tap Rematch to get right back in.</p></section>
-<div class="update"><h2>What's new in build 34</h2><p>Patel rises into the spotlight with the Showtime theme. His new greeting has 300 frames, and 64 extra poses make his reactions smoother on your phone. The sunset stage now extends to the TV and QR remotes. All three games keep their familiar rules and timers.</p></div>
-<section id="modes"><h2>Pick a game</h2>
+<div class="update"><h2>More to discover</h2><p>Build 36 adds 25 Tater Bowl questions and six more of Patel’s Fun Facts. Perfect Pair pauses when the next giver loses connection. Team Pass keeps your controls active if another phone disconnects.</p></div>
+<section id="modes"><h2>Pick a game</h2><p><a href="#bowl">Tater Bowl · Race to the buzzer</a> or choose a clue game below.</p>
 <div class="games">
 <article><small>2 players · 60 sec each</small><h3>Beat the Clock</h3>Take turns giving clues. How many can you get through before your clock runs out?</article>
 <article><small>2 players · 90 sec</small><h3>Perfect Pair</h3>Share one clock and swap roles after every correct guess.</article>

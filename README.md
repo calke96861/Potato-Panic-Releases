@@ -5,9 +5,9 @@
 <a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="explore-hold-my-beer.svg" width="960" alt="Explore Hold My Beer — All gas, no brakes!"></a><br>
 <a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="explore-executive-disorder.svg" width="960" alt="Explore Executive Disorder — Coming soon"></a></p>
 
-<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 34</b><br>Published December 28, 2026 at 5:19 AM EST</p>
+<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 36</b><br>Published December 29, 2026 at 11:57 PM EST</p>
 
-<p align="center"><a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
+<p align="center"><a href="#tater-bowl"><b>New · Tater Bowl</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
 
 <table>
 <tr>
@@ -54,13 +54,23 @@
 </div>
 <br>
 <p align="center">
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build34/Potato-Panic.apk"><img src="android.svg" width="440" alt="Download APK for Android, 77.8 MB"></a><br>
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build34/Potato-Panic.ipa"><img src="iphone.svg" width="440" alt="Download unsigned IPA for iPhone, 33.0 MB, signing required"></a>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.apk"><img src="android.svg" width="440" alt="Download APK for Android, 77.6 MB"></a><br>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.ipa"><img src="iphone.svg" width="440" alt="Download unsigned IPA for iPhone, 32.6 MB, signing required"></a>
 </p>
 <p align="center"><a href="#try-a-clue">Try a clue</a> · <a href="#pick-a-game">Games</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></p>
 </td>
 </tr>
 </table>
+
+## Tater Bowl
+
+**1–8 players · Five questions · 20 seconds to answer**
+
+Choose **Party Games → Tater Bowl → Host a room**. Everyone sees the question. Buzz first to type your answer. A miss gives another player a chance to steal. Each correct answer earns one point. The host can choose **Play too**.
+
+[![Tater Bowl with the public question and sample scores on TV](show/bowl-tv.jpg)](show/bowl-tv.jpg)
+
+**iPhone host and Android guest?** Join the same trusted Wi-Fi. Allow local network access on the iPhone. Scan the host’s QR code on Android, open it in Chrome and tap **Ready**. No guest installation is required. Two automated Chrome guests completed a full quiz. Testing on a physical iPhone and Android pair is still pending.
 
 ## Play on TV
 
@@ -85,11 +95,13 @@ After every match, Patel shares a Fun Fact, even offline. Read it together or ta
 
 [Try more clues on the playtest site →](https://calke96861.github.io/Potato-Panic-Releases/#clue)
 
-## What's new in build 34
+## What's new in Build 36
 
-Patel rises into the spotlight with the Showtime theme. His new greeting has 300 frames, and 64 extra poses make his reactions smoother on your phone. The sunset stage now extends to the TV and QR remotes. All three games keep their familiar rules and timers.
+Play 25 new quiz questions, discover six more of Patel’s Fun Facts and try the improved handoffs in Perfect Pair and Team Pass.
 
 ## Pick a game
+
+**🏆 [Tater Bowl](#tater-bowl)**  Buzz in, answer and see who wins after five questions.
 
 <img src="show/games.svg" width="960" alt="Beat the Clock · 2 players, 60 seconds each. Perfect Pair · 2 players, share 90 seconds and switch roles after each correct guess. Team Pass · 4 or more players, 75 seconds per team.">
 
