@@ -1,18 +1,19 @@
-<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="marquee.svg" width="960" alt="Potato Panic! Open the full playtest site"></a></p>
+<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="marquee.svg" width="100%" alt="Potato Panic"></a></p>
 
-<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="visit-game-site-static.svg" width="960" alt="Visit the Potato Panic website — Try a clue, meet Patel and explore game modes"></a><br>
-<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime-static.svg" width="960" alt="Explore Legal Crime 2027 — Strategy game in Little Italy"></a><br>
-<a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="explore-hold-my-beer.svg" width="960" alt="Explore Hold My Beer — All gas, no brakes!"></a><br>
-<a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="explore-executive-disorder.svg" width="960" alt="Explore Executive Disorder — Coming soon"></a></p>
+<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="homepage.svg" width="560" alt="Visit the Potato Panic homepage"></a></p>
+
+<p align="center">
+<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img width="143" src="games/LegalCrime2027-Releases.svg" alt="Legal Crime 2027"></a>
+<a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img width="143" src="games/Hold-My-Beer-Releases.svg" alt="Hold My Beer"></a>
+<a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img width="143" src="games/Executive-Disorder-Releases.svg" alt="Executive Disorder"></a>
+<a href="https://calke96861.github.io/Back-It-Up-Releases/"><img width="143" src="games/Back-It-Up-Releases.svg" alt="Back It Up!"></a>
+<a href="https://calke96861.github.io/Core-Rush-Releases/"><img width="143" src="games/Core-Rush-Releases.svg" alt="Core Rush"></a>
+</p>
 
 <p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 36</b><br>Published December 29, 2026 at 11:57 PM EST</p>
 
 <p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/#media"><b>Videos</b></a> · <a href="#tater-bowl"><b>New · Tater Bowl</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
 
-<table>
-<tr>
-<td width="34%" align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="menu.jpg" width="270" alt="Patel hosting Potato Panic"></a></td>
-<td width="66%" align="center">
 <a name="installation"></a>
 <img src="show/install.svg" width="590" alt="Give clues. Beat the clock. Start here · Installation">
 <p>Choose your phone before downloading.</p>
@@ -52,15 +53,13 @@
 <p><a href="https://www.signulous.com/sign-apps">Signulous instructions</a> · <a href="https://www.signulous.com/support">Signing support</a> · <a href="https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device">Apple Developer Mode guide</a></p>
 </details>
 </div>
-<br>
+
 <p align="center">
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.apk"><img src="android.svg" width="440" alt="Download APK for Android, 77.6 MB"></a><br>
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.ipa"><img src="iphone.svg" width="440" alt="Download unsigned IPA for iPhone, 32.6 MB, signing required"></a>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
 </p>
+
 <p align="center"><a href="#try-a-clue">Try a clue</a> · <a href="#pick-a-game">Games</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></p>
-</td>
-</tr>
-</table>
 
 ## Tater Bowl
 
@@ -143,5 +142,4 @@ GitHub feedback is public and requires a GitHub account. Include your phone mode
 
 ---
 
-<p align="center"><img src="show/explosive-designs.png" width="184" height="184" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></p>
-
+<p align="center"><img class="studio-logo" src="show/explosive-designs.png" width="144" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></p>
