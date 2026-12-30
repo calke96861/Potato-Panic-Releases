@@ -7,7 +7,7 @@
 
 <p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 36</b><br>Published December 29, 2026 at 11:57 PM EST</p>
 
-<p align="center"><a href="#tater-bowl"><b>New · Tater Bowl</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
+<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/#media"><b>Watch the intro</b></a> · <a href="#tater-bowl"><b>New · Tater Bowl</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
 
 <table>
 <tr>
@@ -71,6 +71,18 @@ Choose **Party Games → Tater Bowl → Host a room**. Everyone sees the questio
 [![Tater Bowl with the public question and sample scores on TV](show/bowl-tv.jpg)](show/bowl-tv.jpg)
 
 **iPhone host and Android guest?** Join the same trusted Wi-Fi. Allow local network access on the iPhone. Scan the host’s QR code on Android, open it in Chrome and tap **Ready**. No guest installation is required. Two automated Chrome guests completed a full quiz. Testing on a physical iPhone and Android pair is still pending.
+
+## Watch the opening
+
+[Play the five-second intro with sound](https://calke96861.github.io/Potato-Panic-Releases/#media) · [Download the MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36.mp4) · [Download 26 full-resolution images](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36-Images.zip)
+
+<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/#media"><img src="show/build36/studio.png" width="200" alt="Watch Patel take the stage"></a></p>
+
+### Inside Tater Bowl
+
+<a href="show/build36/Bowl.jpg"><img src="show/build36/Bowl.jpg" width="23%" alt="Host phone"></a> <a href="show/build36/Bowl-answer.png"><img src="show/build36/Bowl-answer.png" width="23%" alt="Type an answer"></a> <a href="show/build36/Bowl-reveal.png"><img src="show/build36/Bowl-reveal.png" width="23%" alt="Answer reveal"></a> <a href="show/build36/Bowl-final.png"><img src="show/build36/Bowl-final.png" width="23%" alt="Final scores"></a>
+
+[See the full gallery](https://calke96861.github.io/Potato-Panic-Releases/#media) · [TV answer reveal](show/build36/tv-reveal.jpg) · [Patrick and Ginger’s story](show/build36/about.png)
 
 ## Play on TV
 

@@ -117,6 +117,18 @@ footer img{width:184px;max-width:100%;height:auto}
 #bowl .screens{display:grid;grid-template-columns:3.2fr 1fr;align-items:center;gap:2%}
 #bowl img{height:auto;border:1px solid #ffd273;border-radius:12px}
 @media(max-width:560px){#bowl .screens{grid-template-columns:1fr;gap:12px}#bowl .screens a:last-child{width:54%;margin:auto}}
+#media{scroll-margin-top:16px}
+#media .opening{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:clamp(16px,4vw,44px);align-items:center}
+#media video{width:100%;display:block;aspect-ratio:780/1688;background:#02061b;border-radius:16px;outline:1px solid #ffd273}
+#media video:focus-visible{outline:3px solid #80f7ff}
+#media p{margin:12px 0}
+#media .stills{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 14px;margin:22px 0}
+#media .stills a{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;font-weight:700;font-size:.92rem;text-align:center;gap:8px}
+#media .stills img{width:100%;height:auto;border-radius:12px;border:1px solid #765991}
+#media .stills a:hover img{border-color:#ffd273}
+#media .wide{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#media .wide img{height:auto;border-radius:10px}
+@media(max-width:620px){#media .opening{display:flex;flex-direction:column-reverse;text-align:center}#media video{width:min(65vw,225px)}#media .stills{grid-template-columns:repeat(2,1fr)}#media .wide{grid-template-columns:1fr}}
 </style></head>
 <body><main>
 <header>
@@ -173,7 +185,7 @@ footer img{width:184px;max-width:100%;height:auto}
 <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.apk"><img src="android.svg" alt="Download APK for Android, 77.6 MB"></a>
 <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.ipa"><img src="iphone.svg" alt="Download unsigned IPA for iPhone, 32.6 MB, signing required"></a>
 </nav>
-<div class="jump"><a href="#bowl">New · Tater Bowl</a><a href="#play-on-tv">Play on TV</a><a href="#clue">Try a clue</a><a href="#facts">Fun Facts</a><a href="#modes">Games</a><a href="#feedback">Feedback</a><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></div>
+<div class="jump"><a href="#media">Watch intro</a><a href="#bowl">New · Tater Bowl</a><a href="#play-on-tv">Play on TV</a><a href="#clue">Try a clue</a><a href="#facts">Fun Facts</a><a href="#modes">Games</a><a href="#feedback">Feedback</a><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></div>
 </div></div></header>
 <section id="bowl" aria-labelledby="bowl-title">
 <h2 id="bowl-title">New in Build 36 · Tater Bowl</h2>
@@ -188,6 +200,25 @@ footer img{width:184px;max-width:100%;height:auto}
 <p>Watch the clocks, follow the score and see who’s up next. Only the clue giver sees the secret word.</p>
 <a href="show/tv-clock.jpg"><img src="show/tv-clock.jpg" width="1440" height="810" alt="Beat the Clock on TV with Patel between Ginger’s running clock and Patrick’s frozen clock"></a>
 <p>Tap <b>Play on TV</b> on the host phone and follow the setup steps. If the TV shows a copy of your phone screen, stop mirroring before you play.</p>
+</section>
+<section id="media" aria-labelledby="media-title">
+<div class="opening">
+<video controls playsinline preload="none" poster="show/build36/studio.png" aria-label="Patel rises behind his podium as the Potato Panic title and studio logo appear. Instrumental music."><source src="show/build36/opening.mp4" type="video/mp4"><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36.mp4">Download the opening</a></video>
+<div><h2 id="media-title">Watch the opening</h2>
+<p>Patel takes the stage under the California Sunset arch. Press play for the five-second Showtime theme.</p>
+<p><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36.mp4">Download video</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36-Images.zip">Download all 26 images</a></p>
+<h3>Inside Build 36</h3><p>Follow a Tater Bowl question from the host’s phone to the final scores. Tap any screenshot to enlarge it.</p></div></div>
+<div class="stills"><a href="show/build36/Bowl.jpg"><img loading="lazy" src="show/build36/Bowl.jpg" alt="">Host phone</a>
+<a href="show/build36/Bowl-answer.png"><img loading="lazy" src="show/build36/Bowl-answer.png" alt="">Type an answer</a>
+<a href="show/build36/Bowl-reveal.png"><img loading="lazy" src="show/build36/Bowl-reveal.png" alt="">Answer reveal</a>
+<a href="show/build36/Bowl-final.png"><img loading="lazy" src="show/build36/Bowl-final.png" alt="">Final scores</a>
+<a href="show/build36/TeamSetup.jpg"><img loading="lazy" src="show/build36/TeamSetup.jpg" alt="">Team Pass</a>
+<a href="show/build36/PhoneChoices.jpg"><img loading="lazy" src="show/build36/PhoneChoices.jpg" alt="">Connect phones</a>
+<a href="show/build36/Topics.jpg"><img loading="lazy" src="show/build36/Topics.jpg" alt="">Tater Tots</a>
+<a href="show/build36/Discovery.jpg"><img loading="lazy" src="show/build36/Discovery.jpg" alt="">Patel’s Fun Fact</a>
+</div>
+<div class="wide"><a href="show/build36/TV.jpg"><img loading="lazy" src="show/build36/TV.jpg" alt="Patel on the TV welcome screen"></a><a href="show/build36/tv-reveal.jpg"><img loading="lazy" src="show/build36/tv-reveal.jpg" alt="Tater Bowl answer and score on TV"></a></div>
+<p><a href="show/build36/BowlCompact.jpg">Compact host screen</a> · <a href="show/build36/about.png">Patrick and Ginger’s story</a></p>
 </section>
 <section id="clue" aria-labelledby="round">
 <h2 id="round">Patel’s warm-up</h2>
