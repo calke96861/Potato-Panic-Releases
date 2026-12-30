@@ -118,9 +118,24 @@ footer img{width:184px;max-width:100%;height:auto}
 #bowl img{height:auto;border:1px solid #ffd273;border-radius:12px}
 @media(max-width:560px){#bowl .screens{grid-template-columns:1fr;gap:12px}#bowl .screens a:last-child{width:54%;margin:auto}}
 #media{scroll-margin-top:16px}
-#media .opening{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:clamp(16px,4vw,44px);align-items:center}
-#media video{width:100%;display:block;aspect-ratio:780/1688;background:#02061b;border-radius:16px;outline:1px solid #ffd273}
-#media video:focus-visible{outline:3px solid #80f7ff}
+#media .reels{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:start;gap:20px;margin:24px 0 36px}
+#media .reels article{grid-column:span 2;background:linear-gradient(145deg,#2c2148,#10122c);border:1px solid #765991;border-radius:18px;overflow:hidden;scroll-margin-top:18px}
+#media .reels article:target{border-color:#ffd273;box-shadow:0 0 16px #ffc14b50}
+#media .reels article>div{padding:15px 16px 18px;font-size:.91rem}
+#media .reels article p{margin:6px 0 14px;min-height:3.1em;color:#eee3fb}
+#media .reels article a{font-weight:700}
+#media .reels video{width:100%;display:block;aspect-ratio:9/16;background:#02061b;object-fit:contain}
+#media .reels #watch-tv{grid-column:1/-1}
+#media .reels #watch-tv video{aspect-ratio:16/9}
+#media .reels #watch-tv p{min-height:0}
+#media .reels #watch-premiere{grid-column:2/span 2}
+#media .reels video:focus-visible{outline:3px solid #80f7ff;outline-offset:-4px}
+@media(max-width:720px){
+ #media .reels{grid-template-columns:1fr}
+ #media .reels article,#media .reels #watch-premiere{grid-column:1;max-width:min(100%,36svh);justify-self:center;width:100%}
+ #media .reels #watch-tv{max-width:100%}
+ #media .reels article p{min-height:0}
+}
 #media p{margin:12px 0}
 #media .stills{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 14px;margin:22px 0}
 #media .stills a{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;font-weight:700;font-size:.92rem;text-align:center;gap:8px}
@@ -128,7 +143,7 @@ footer img{width:184px;max-width:100%;height:auto}
 #media .stills a:hover img{border-color:#ffd273}
 #media .wide{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 #media .wide img{height:auto;border-radius:10px}
-@media(max-width:620px){#media .opening{display:flex;flex-direction:column-reverse;text-align:center}#media video{width:min(65vw,225px)}#media .stills{grid-template-columns:repeat(2,1fr)}#media .wide{grid-template-columns:1fr}}
+@media(max-width:620px){#media .stills{grid-template-columns:repeat(2,1fr)}#media .wide{grid-template-columns:1fr}}
 </style></head>
 <body><main>
 <header>
@@ -186,7 +201,7 @@ footer img{width:184px;max-width:100%;height:auto}
 <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.apk"><img src="android.svg" alt="Download APK for Android, 77.6 MB"></a>
 <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic.ipa"><img src="iphone.svg" alt="Download unsigned IPA for iPhone, 32.6 MB, signing required"></a>
 </nav>
-<div class="jump"><a href="#media">Watch intro</a><a href="#bowl">New · Tater Bowl</a><a href="#play-on-tv">Play on TV</a><a href="#clue">Try a clue</a><a href="#facts">Fun Facts</a><a href="#modes">Games</a><a href="#feedback">Feedback</a><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></div>
+<div class="jump"><a href="#media">Videos</a><a href="#bowl">New · Tater Bowl</a><a href="#play-on-tv">Play on TV</a><a href="#clue">Try a clue</a><a href="#facts">Fun Facts</a><a href="#modes">Games</a><a href="#feedback">Feedback</a><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></div>
 </div></div></header>
 <section id="bowl" aria-labelledby="bowl-title">
 <h2 id="bowl-title">New in Build 36 · Tater Bowl</h2>
@@ -203,12 +218,45 @@ footer img{width:184px;max-width:100%;height:auto}
 <p>Tap <b>Play on TV</b> on the host phone and follow the setup steps. If the TV shows a copy of your phone screen, stop mirroring before you play.</p>
 </section>
 <section id="media" aria-labelledby="media-title">
-<div class="opening">
-<video controls playsinline preload="none" poster="show/build36/studio.png" aria-label="Patel rises behind his podium as the Potato Panic title and studio logo appear. Instrumental music."><source src="show/build36/opening.mp4" type="video/mp4"><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36.mp4">Download the opening</a></video>
-<div><h2 id="media-title">Watch the opening</h2>
-<p>Patel takes the stage under the California Sunset arch. Press play for the five-second Showtime theme.</p>
-<p><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36.mp4">Download video</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36-Images.zip">Download all 26 images</a></p>
-<h3>Inside Build 36</h3><p>Follow a Tater Bowl question from the host’s phone to the final scores. Tap any screenshot to enlarge it.</p></div></div>
+<h2 id="media-title">Watch Potato Panic</h2>
+<p>Six videos from Build 36. Pick a preview or download the full-size MP4. The demos use sample players and scores.</p>
+<div class="reels">
+<article id="watch-social">
+<video controls playsinline preload="none" poster="show/build36/films/Social.jpg" aria-label="Quick play"><source src="show/build36/films/Social.mp4" type="video/mp4"><track kind="captions" src="show/build36/films/Social.vtt" srclang="en" label="English"><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Social-36.mp4">Download video</a></video>
+<div><h3>Quick play</h3><p>Guess the word, then try Perfect Pair and Tater Bowl.</p><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Social-36.mp4" aria-label="Download Quick play MP4">Download MP4</a> · 0:30</div>
+</article>
+<article id="watch-game-night">
+<video controls playsinline preload="none" poster="show/build36/films/Game-Night.jpg" aria-label="Game Night"><source src="show/build36/films/Game-Night.mp4" type="video/mp4"><track kind="captions" src="show/build36/films/Game-Night.vtt" srclang="en" label="English"><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Game-Night-36.mp4">Download video</a></video>
+<div><h3>Game Night</h3><p>Take a shot at two questions with Patel.</p><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Game-Night-36.mp4" aria-label="Download Game Night MP4">Download MP4</a> · 0:44</div>
+</article>
+<article id="watch-studio">
+<video controls playsinline preload="none" poster="show/build36/films/Studio.jpg" aria-label="Studio tour"><source src="show/build36/films/Studio.mp4" type="video/mp4"><track kind="captions" src="show/build36/films/Studio.vtt" srclang="en" label="English"><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Studio-36.mp4">Download video</a></video>
+<div><h3>Studio tour</h3><p>Learn all four games, meet Patel and play along.</p><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Studio-36.mp4" aria-label="Download Studio tour MP4">Download MP4</a> · 1:09</div>
+</article>
+<article id="watch-tv">
+<video controls playsinline preload="none" poster="show/build36/films/TV.jpg" aria-label="On the big screen"><source src="show/build36/films/TV.mp4" type="video/mp4"><track kind="captions" src="show/build36/films/TV.vtt" srclang="en" label="English"><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-TV-36.mp4">Download video</a></video>
+<div><h3>On the big screen</h3><p>Follow one Tater Bowl question from buzz to reveal.</p><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-TV-36.mp4" aria-label="Download On the big screen MP4">Download MP4</a> · 0:21</div>
+</article>
+<article id="watch-premiere">
+<video controls playsinline preload="none" poster="show/build36/films/Premiere.jpg" aria-label="Premiere teaser"><source src="show/build36/films/Premiere.mp4" type="video/mp4"><track kind="captions" src="show/build36/films/Premiere.vtt" srclang="en" label="English"><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Premiere-36.mp4">Download video</a></video>
+<div><h3>Premiere teaser</h3><p>Grab a phone and join the show.</p><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Premiere-36.mp4" aria-label="Download Premiere teaser MP4">Download MP4</a> · 0:09</div>
+</article>
+<article id="watch-opening">
+<video controls playsinline preload="none" poster="show/build36/films/Opening.jpg" aria-label="Showtime opening"><source src="show/build36/films/Opening.mp4" type="video/mp4"><track kind="captions" src="show/build36/films/Opening.vtt" srclang="en" label="English"><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Opening-36.mp4">Download video</a></video>
+<div><h3>Showtime opening</h3><p>The podium rises to the Showtime theme.</p><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Opening-36.mp4" aria-label="Download Showtime opening MP4">Download MP4</a> · 0:05</div>
+</article>
+</div>
+<script>
+document.querySelectorAll('.reels video').forEach(player => {
+  player.addEventListener('play', () => {
+    document.querySelectorAll('.reels video').forEach(other => {
+      if (other !== player && !other.paused) other.pause();
+    });
+  });
+});
+</script>
+<h3>Inside Build 36</h3>
+<p><a href="show/build36/opening.mp4">Original in-game intro</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36-Images.zip">Download 26 images</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Captions-36.zip">English captions</a></p>
 <div class="stills"><a href="show/build36/Bowl.jpg"><img loading="lazy" src="show/build36/Bowl.jpg" alt="">Host phone</a>
 <a href="show/build36/Bowl-answer.png"><img loading="lazy" src="show/build36/Bowl-answer.png" alt="">Type an answer</a>
 <a href="show/build36/Bowl-reveal.png"><img loading="lazy" src="show/build36/Bowl-reveal.png" alt="">Answer reveal</a>

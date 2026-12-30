@@ -7,7 +7,7 @@
 
 <p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 36</b><br>Published December 29, 2026 at 11:57 PM EST</p>
 
-<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/#media"><b>Watch the intro</b></a> · <a href="#tater-bowl"><b>New · Tater Bowl</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
+<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/#media"><b>Videos</b></a> · <a href="#tater-bowl"><b>New · Tater Bowl</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
 
 <table>
 <tr>
@@ -72,11 +72,20 @@ Choose **Party Games → Tater Bowl → Host a room**. Everyone sees the questio
 
 **iPhone host and Android guest?** Join the same trusted Wi-Fi. Allow local network access on the iPhone. Scan the host’s QR code on Android, open it in Chrome and tap **Ready**. No guest installation is required. Two automated Chrome guests completed a full quiz. Testing on a physical iPhone and Android pair is still pending.
 
-## Watch the opening
+## Watch Potato Panic
 
-[Play the five-second intro with sound](https://calke96861.github.io/Potato-Panic-Releases/#media) · [Download the MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36.mp4) · [Download 26 full-resolution images](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36-Images.zip)
+[Play all six previews on the website](https://calke96861.github.io/Potato-Panic-Releases/#media) · [English captions](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Captions-36.zip)
 
-<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/#media"><img src="show/build36/studio.png" width="200" alt="Watch Patel take the stage"></a></p>
+| Video | Time | Download |
+| --- | ---: | --- |
+| [Quick play](https://calke96861.github.io/Potato-Panic-Releases/#watch-social) | 0:30 | [MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Social-36.mp4) |
+| [Game Night](https://calke96861.github.io/Potato-Panic-Releases/#watch-game-night) | 0:44 | [MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Game-Night-36.mp4) |
+| [Studio tour](https://calke96861.github.io/Potato-Panic-Releases/#watch-studio) | 1:09 | [MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Studio-36.mp4) |
+| [On the big screen](https://calke96861.github.io/Potato-Panic-Releases/#watch-tv) | 0:21 | [MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-TV-36.mp4) |
+| [Premiere teaser](https://calke96861.github.io/Potato-Panic-Releases/#watch-premiere) | 0:09 | [MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Premiere-36.mp4) |
+| [Showtime opening](https://calke96861.github.io/Potato-Panic-Releases/#watch-opening) | 0:05 | [MP4](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Opening-36.mp4) |
+
+[Original in-game intro](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36.mp4) · [Download 26 full-resolution images](https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build36/Potato-Panic-Build36-Images.zip)
 
 ### Inside Tater Bowl
 
