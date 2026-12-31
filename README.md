@@ -10,7 +10,7 @@
 <a href="https://calke96861.github.io/Core-Rush-Releases/"><img width="143" src="games/Core-Rush-Releases.svg" alt="Core Rush"></a>
 </p>
 
-<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 40</b><br>Published Dec 31, 2026 · 1:16 AM EST</p>
+<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 40</b><br>Published Dec 31, 2026 · 1:15 AM EST</p>
 
 <p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/#media"><b>Opening video</b></a> · <a href="#tater-bowl"><b>Tater Bowl</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
 
