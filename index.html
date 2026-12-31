@@ -22,7 +22,7 @@ h1,p,h2,h3{margin:0}
 h1 img{filter:drop-shadow(0 10px 18px #0004)}
 .stage{display:grid;grid-template-columns:40% 55%;gap:5%;align-items:center;padding:30px 3% 36px}
 .patel{position:relative;overflow:hidden;aspect-ratio:443/365;border-radius:48% 48% 15% 15% / 65% 65% 12% 12%;box-shadow:0 0 42px #ff962333,0 16px 25px #09041980;border-bottom:4px solid #f5b44e}
-.patel img{position:absolute;top:-46%}
+.patel img{position:absolute;top:-51%}
 .pitch{text-align:center}
 h2,h3{color:#ffda79;font-weight:900;line-height:1.15;letter-spacing:-.035em}
 h2{font-size:clamp(1.55rem,3.2vw,2rem)}
@@ -114,10 +114,10 @@ footer img{width:184px;max-width:100%;height:auto}
 .other-game:focus-visible{outline:3px solid white;outline-offset:4px}
 #bowl{scroll-margin-top:16px}
 #bowl p{margin:.8rem 0}
-#bowl .screens{display:grid;grid-template-columns:3.2fr 1fr;align-items:center;gap:2%}
-#bowl img{height:auto;border:1px solid #ffd273;border-radius:12px}
-@media(max-width:560px){#bowl .screens{grid-template-columns:1fr;gap:12px}#bowl .screens a:last-child{width:54%;margin:auto}}
-#media{scroll-margin-top:16px}
+#bowl .screens{display:flex;gap:5%;justify-content:center;margin:22px auto;max-width:500px}
+#bowl .screens a{width:46%;text-align:center;font-weight:bold;text-decoration:none}
+#bowl img{border:1px solid #ffd273;border-radius:12px;margin-top:8px}
+#play-on-tv{display:block} #play-on-tv,#media{scroll-margin-top:16px}
 #media .reels{display:grid;grid-template-columns:minmax(0,2.7fr) minmax(0,1fr);align-items:start;gap:20px;margin:24px 0 36px}
 #media .reels article{grid-column:auto;background:linear-gradient(145deg,#2c2148,#10122c);border:1px solid #765991;border-radius:18px;overflow:hidden;scroll-margin-top:18px}
 #media .reels article:target{border-color:#ffd273;box-shadow:0 0 16px #ffc14b50}
@@ -126,7 +126,7 @@ footer img{width:184px;max-width:100%;height:auto}
 #media .reels article a{font-weight:700}
 #media .reels video{width:100%;display:block;aspect-ratio:9/16;background:#02061b;object-fit:contain}
 #media .reels #watch-opening video{aspect-ratio:780/1688}
-#media .reels #watch-tv video{aspect-ratio:16/9}
+#media .reels #watch-tv img{aspect-ratio:16/9;object-fit:contain}
 #media .reels #watch-tv p{min-height:0}
 #media .reels video:focus-visible{outline:3px solid #80f7ff;outline-offset:-4px}
 @media(max-width:720px){
@@ -178,14 +178,14 @@ header>.studio-sign{margin-bottom:20px}
 <body><main>
 <header>
 <a class="studio-sign" href="#" aria-label="Explosive Designs Game Studio, back to top"><img src="show/explosive-designs.png" alt="" width="48" height="48"><span class="studio-type">Explosive Designs<span>Game Studio</span></span></a>
-<div class="top"><b>Public playtest</b><span>v1.6.0 &nbsp; / &nbsp; Build 38</span><time datetime="2026-12-30T17:03:39Z">Published Dec 30, 2026 · 12:03 PM EST</time></div>
+<div class="top"><b>Public playtest</b><span>v1.6.0 &nbsp; / &nbsp; Build 40</span><time datetime="2026-12-31T06:16:00Z">Published Dec 31, 2026 · 1:16 AM EST</time></div>
 <h1><img src="marquee.svg" width="960" style="height:auto;aspect-ratio:960/186" alt="Potato Panic!"></h1>
 
 <div class="stage">
-<div class="patel"><img src="menu.jpg" alt="Patel waving from his game show podium"></div>
+<div class="patel"><img src="show/build40/Patel-MenuLarge.png" alt="Patel waving from his game show podium"></div>
 <div class="pitch">
 <h2>Give clues. Beat the clock.</h2>
-<p>Share a phone for clues or buzz in from your own. Patel hosts.</p>
+<p>Play on one phone or invite friends to buzz in from theirs. <a href="#media">Watch Patel open the show at Pacific Cove.</a></p>
 <section id="install" aria-labelledby="guide-title">
 <h2 id="guide-title"><span>Start here</span> Installation</h2>
 <p>Choose your phone to see the steps before downloading.</p>
@@ -225,46 +225,36 @@ header>.studio-sign{margin-bottom:20px}
 <p><a href="https://www.signulous.com/sign-apps">Signulous instructions</a> · <a href="https://www.signulous.com/support">Signing support</a> · <a href="https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device">Apple Developer Mode guide</a></p>
 </details>
 </section>
-<div class="studio-platforms" role="group" aria-label="Mobile downloads"><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build38/Potato-Panic.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build38/Potato-Panic.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a></div>
-<div class="jump"><a href="#night">Game Night</a><a href="#media">Videos</a><a href="#bowl">Tater Bowl</a><a href="#play-on-tv">Play on TV</a><a href="#clue">Try a clue</a><a href="#facts">Fun Facts</a><a href="#modes">Games</a><a href="#feedback">Feedback</a><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></div>
+<div class="studio-platforms" role="group" aria-label="Mobile downloads"><a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build40/Potato-Panic.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build40/Potato-Panic.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a></div>
+<div class="jump"><a href="#night">Game Night</a><a href="#media">Opening video</a><a href="#bowl">Tater Bowl</a><a href="#play-on-tv">Play on TV</a><a href="#clue">Try a clue</a><a href="#facts">Fun Facts</a><a href="#modes">Games</a><a href="#feedback">Feedback</a><a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></div>
 </div></div></header>
 <section id="night"><h2>One scan. Four games.</h2><p>Open <b>Party Games → Game Night Lobby</b>. Up to eight players can scan one QR code on the same Wi-Fi. Switch games without reconnecting, then see who won the night.</p>
-<div class="gallery"><a href="show/build38/Host.png"><img loading="lazy" src="show/build38/Host.png" alt="Choose a game"></a><a href="show/build38/Recovery.png"><img loading="lazy" src="show/build38/Recovery.png" alt="Replace a phone"></a><a href="show/build38/Ceremony.png"><img loading="lazy" src="show/build38/Ceremony.png" alt="Championship"></a></div>
+<div class="gallery"><a href="show/build40/Host.png"><img loading="lazy" src="show/build40/Host.png" alt="Choose a game"></a><a href="show/build40/Recovery.png"><img loading="lazy" src="show/build40/Recovery.png" alt="Replace a phone"></a><a href="show/build40/Ceremony.png"><img loading="lazy" src="show/build40/Ceremony.png" alt="Championship"></a></div>
 <p>Lost a phone? The host can issue a one-use QR code for 90 seconds so you keep your seat and points. Disconnected screens hide player details. Spectators can reconnect without interrupting a turn.</p></section>
 <section id="bowl" aria-labelledby="bowl-title">
 <h2 id="bowl-title">Tater Bowl</h2>
 <p><b>1–8 players · Five questions · 20 seconds to answer</b></p>
 <p>Choose <b>Party Games → Tater Bowl → Host a room</b>. Buzz first to type your answer. A miss gives another player a chance to steal. Each correct answer earns one point. Hosting? Tap <b>Play too</b> to take a seat.</p>
-<div class="screens"><a href="show/bowl-tv.jpg"><img src="show/bowl-tv.jpg" alt="Tater Bowl question, timer and example scoreboard on TV"></a><a href="show/bowl-remote.png"><img src="show/bowl-remote.png" alt="Guest remote with a red buzz button"></a></div>
+<div class="screens"><a href="show/build40/Patel-Bowl.png">Host phone<img loading="lazy" src="show/build40/Patel-Bowl.png" alt="Tater Bowl question and countdown"></a><a href="show/build40/Bowl-open.png">Guest phone<img loading="lazy" src="show/build40/Bowl-open.png" alt="The same question with a red buzz button"></a></div>
 <p><b>iPhone host and Android guest?</b> Join the same trusted Wi-Fi. Allow local network access on the iPhone. Scan the QR code on Android, open the link in Chrome and tap <b>Ready</b>. No guest installation is required.</p>
-<p>Tater Bowl now checks close spellings more carefully. If the host takes a call, the timer pauses. Keep the same tab open to resume your answer. Two automated Chrome guests completed the quiz. Testing on a physical iPhone and Android pair is still pending.</p>
-</section>
-<section id="play-on-tv" aria-labelledby="tv-title">
-<h2 id="tv-title">Play on TV</h2>
-<p>Watch the clocks, follow the score and see who’s up next. Only the clue giver sees the secret word.</p>
-<a href="show/build38/night-lobby.jpg"><img src="show/build38/night-lobby.jpg" width="1440" height="810" alt="Game Night lobby on TV with sample contestants"></a>
-<p>Tap <b>Play on TV</b> on the host phone and follow the setup steps. If the TV shows a copy of your phone screen, stop mirroring before you play.</p>
+<p>If the host takes a call, the timer pauses. Keep the same tab open to resume your answer. Two automated Chrome guests completed the quiz. Testing on a physical iPhone and Android pair is still pending.</p>
 </section>
 <section id="media" aria-labelledby="media-title">
-<h2 id="media-title">Watch Potato Panic</h2>
-<div class="reels"><article id="watch-tv">
-<video controls playsinline preload="none" poster="show/build36/films/TV.jpg" aria-label="On the big screen"><source src="show/build36/films/TV.mp4" type="video/mp4"><track kind="captions" src="show/build36/films/TV.vtt" srclang="en" label="English"><a download href="show/build36/films/TV.mp4">Download video</a></video>
-<div><h3>On the big screen</h3><p>Follow one Tater Bowl question from buzz to reveal.</p><a download href="show/build36/films/TV.mp4" aria-label="Download On the big screen MP4">Download MP4</a> · 0:21</div>
+<h2 id="media-title">Welcome to Pacific Cove</h2>
+<p>Look for the lighthouse and the Ferris wheel behind Patel. The scenery settles before you play. Turn on Reduce Motion to skip the movement.</p>
+<div class="reels">
+<article id="watch-tv">
+<a id="play-on-tv" href="show/build40/Patel-TV.png"><img loading="lazy" src="show/build40/Patel-TV.png" alt="TV scoreboard with Patel between the player scores and the timer below"></a>
+<div><h3>Play on TV</h3>
+<p>Tap <b>Play on TV</b> on the host phone. Everyone can follow the score and clock. The clue stays on the giver’s phone.</p>
+<p>If you see a copy of your phone screen on the TV, stop mirroring before you play.</p>
+<a href="show/build40/Patel-TV.png">Enlarge scoreboard</a></div>
 </article>
 <article id="watch-opening">
-<video controls playsinline preload="none" aria-label="Build 38 opening" poster="show/build36/films/Opening.jpg"><source src="show/build38/Opening.mp4" type="video/mp4"><track kind="captions" src="show/build38/Opening.vtt" srclang="en" label="English"></video>
-<div><h3>Showtime</h3><a download href="show/build38/Opening.mp4">Download MP4</a> · 0:05</div>
+<video controls playsinline preload="none" aria-label="Potato Panic Build 40 opening" poster="show/build40/Patel-Studio.png"><source src="show/build40/Opening.mp4" type="video/mp4"><track kind="captions" src="show/build40/Opening.vtt" srclang="en" label="English"></video>
+<div><h3>Showtime</h3><a download href="show/build40/Opening.mp4">Download MP4</a> · 0:05</div>
 </article></div>
-<script>
-document.querySelectorAll('.reels video').forEach(player => {
-  player.addEventListener('play', () => {
-    document.querySelectorAll('.reels video').forEach(other => {
-      if (other !== player && !other.paused) other.pause();
-    });
-  });
-});
-</script>
 </section>
 <section id="clue" aria-labelledby="round">
 <h2 id="round">Patel’s warm-up</h2>

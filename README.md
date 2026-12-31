@@ -10,9 +10,9 @@
 <a href="https://calke96861.github.io/Core-Rush-Releases/"><img width="143" src="games/Core-Rush-Releases.svg" alt="Core Rush"></a>
 </p>
 
-<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 38</b><br>Published Dec 30, 2026 · 12:03 PM EST</p>
+<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 40</b><br>Published Dec 31, 2026 · 1:16 AM EST</p>
 
-<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/#media"><b>Videos</b></a> · <a href="#tater-bowl"><b>New · Tater Bowl</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
+<p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/#media"><b>Opening video</b></a> · <a href="#tater-bowl"><b>Tater Bowl</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
 
 <a name="installation"></a>
 <img src="show/install.svg" width="590" alt="Give clues. Beat the clock. Start here · Installation">
@@ -55,39 +55,43 @@
 </div>
 
 <p align="center">
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build38/Potato-Panic.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build38/Potato-Panic.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build40/Potato-Panic.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build40/Potato-Panic.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
 </p>
 
 <p align="center"><a href="#try-a-clue">Try a clue</a> · <a href="#pick-a-game">Games</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></p>
+
+## Welcome to Pacific Cove
+
+[![Patel at the podium between the two scores on TV](show/build40/Patel-TV.png)](https://calke96861.github.io/Potato-Panic-Releases/#media)
+
+[Watch the five-second opening](https://calke96861.github.io/Potato-Panic-Releases/#media) · [See the phone menu](show/build40/Patel-MenuLarge.png) · [Release notes and checksums](https://github.com/calke96861/Potato-Panic-Releases/releases/tag/v1.6.0-build40)
+
+Look for the lighthouse and the Ferris wheel behind Patel. The scenery settles before play. Reduce Motion skips the menu movement.
 
 ## Game Night Lobby
 
 Open <b>Party Games → Game Night Lobby</b>. Up to eight players can scan one QR code on the same Wi-Fi. Switch games without reconnecting, then see who won the night.
 
-<p align="center"><a href="show/build38/Host.png"><img width="28%" src="show/build38/Host.png" alt="Choose a game"></a> <a href="show/build38/Recovery.png"><img width="28%" src="show/build38/Recovery.png" alt="Replace a phone"></a> <a href="show/build38/Ceremony.png"><img width="28%" src="show/build38/Ceremony.png" alt="Championship"></a></p>
+<p align="center"><a href="show/build40/Host.png"><img width="28%" src="show/build40/Host.png" alt="Choose a game"></a> <a href="show/build40/Recovery.png"><img width="28%" src="show/build40/Recovery.png" alt="Replace a phone"></a> <a href="show/build40/Ceremony.png"><img width="28%" src="show/build40/Ceremony.png" alt="Championship"></a></p>
 
 Lost a phone? The host can issue a one-use QR code for 90 seconds so you keep your seat and points. Disconnected screens hide player details. Spectators can reconnect without interrupting a turn.
 
-[Watch the TV demo and Build 38 opening](https://calke96861.github.io/Potato-Panic-Releases/#media)
-
 ## Tater Bowl
 
-Tater Bowl now checks close spellings more carefully. If the host takes a call, the timer pauses. Keep the same tab open to resume your answer.
+If the host takes a call, the timer pauses. Keep the same tab open to resume your answer.
 
 **1–8 players · Five questions · 20 seconds to answer**
 
 Choose **Party Games → Tater Bowl → Host a room**. Everyone sees the question. Buzz first to type your answer. A miss gives another player a chance to steal. Each correct answer earns one point. The host can choose **Play too**.
 
-[![Tater Bowl with the public question and sample scores on TV](show/bowl-tv.jpg)](show/bowl-tv.jpg)
+[See the host screen](show/build40/Patel-Bowl.png) · [See the guest buzzer](show/build40/Bowl-open.png)
 
 **iPhone host and Android guest?** Join the same trusted Wi-Fi. Allow local network access on the iPhone. Scan the host’s QR code on Android, open it in Chrome and tap **Ready**. No guest installation is required. Two automated Chrome guests completed a full quiz. Testing on a physical iPhone and Android pair is still pending.
 
 ## Play on TV
 
 Watch the clocks, follow the score and see who’s up next. Only the clue giver sees the secret word.
-
-[![Game Night lobby with sample contestants](show/build38/night-lobby.jpg)](https://calke96861.github.io/Potato-Panic-Releases/#play-on-tv)
 
 Tap <b>Play on TV</b> on the host phone and follow the setup steps. If the TV shows a copy of your phone screen, stop mirroring before you play.
 
@@ -115,7 +119,6 @@ After every match, Patel shares a Fun Fact, even offline. Read it together or ta
 **🌎 Potluck**  Mix Everyday Life, Entertainment & Fun, Around the World and Science & Discovery in one game.
 
 **🌱 Tater Tots**  Pick a grade and topic in Tater Tots, or choose Brain Mix for a surprise from any of that grade’s three topics.
-
 
 ## How it started
 I'm Patrick, a retired Marine and the creator of Potato Panic. I started with a tiny M5StickC handheld and a simple question. Could I get everyone in the room shouting guesses at the same time? Ginger and I love learning things together, so we gave our host Patel one more job. After each game, he shares a fact you can take away from the round.
