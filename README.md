@@ -10,7 +10,7 @@
 <a href="https://calke96861.github.io/Core-Rush-Releases/"><img width="143" src="games/Core-Rush-Releases.svg" alt="Core Rush"></a>
 </p>
 
-<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 40</b><br>Published Dec 31, 2026 · 1:15 AM EST</p>
+<p align="center"><b>PUBLIC PLAYTEST　·　v1.6.0　·　BUILD 45</b><br>Published Jan 1, 2027 · 10:48 PM EST</p>
 
 <p align="center"><a href="https://calke96861.github.io/Potato-Panic-Releases/#media"><b>Opening video</b></a> · <a href="#tater-bowl"><b>Tater Bowl</b></a> · <a href="#play-on-tv"><b>Play on TV</b></a> · <a href="#patels-fun-facts">Patel’s Fun Facts</a> · <a href="#playtest-feedback">Feedback</a></p>
 
@@ -55,17 +55,25 @@
 </div>
 
 <p align="center">
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build40/Potato-Panic.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
-<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build40/Potato-Panic.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build45/Potato-Panic.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
+<a href="https://github.com/calke96861/Potato-Panic-Releases/releases/download/v1.6.0-build45/Potato-Panic.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
 </p>
 
 <p align="center"><a href="#try-a-clue">Try a clue</a> · <a href="#pick-a-game">Games</a> · <a href="https://github.com/calke96861/Potato-Panic-Releases/releases">Releases</a></p>
 
+## What’s new in Build 45
+
+**Beat the Clock** gives each player 60 seconds. Choose 16 seconds per clue on Beginner or 11 on Expert. Both clocks stop during handoffs. After both players finish, the most correct guesses win.
+
+**Perfect Pair Party** lets two to four pairs compete on one phone. Each partner gives clues for 45 seconds. In Together, look for the centered score and improved player photos on TV.
+
+[Perfect Pair scoreboard](show/build45/tv-pair.png) · [Perfect Pair Party scoreboard](show/build45/tv-party.png)
+
 ## Welcome to Pacific Cove
 
-[![Patel at the podium between the two scores on TV](show/build40/Patel-TV.png)](https://calke96861.github.io/Potato-Panic-Releases/#media)
+[![Patel at the podium between the two scores on TV](show/build45/Beat-the-Clock.png)](https://calke96861.github.io/Potato-Panic-Releases/#media)
 
-[Watch the five-second opening](https://calke96861.github.io/Potato-Panic-Releases/#media) · [See the phone menu](show/build40/Patel-MenuLarge.png) · [Release notes and checksums](https://github.com/calke96861/Potato-Panic-Releases/releases/tag/v1.6.0-build40)
+[Watch the nine-second opening](https://calke96861.github.io/Potato-Panic-Releases/#media) · [See the phone menu](show/build45/Patel-MenuLarge.png) · [Release notes and checksums](https://github.com/calke96861/Potato-Panic-Releases/releases/tag/v1.6.0-build45)
 
 Look for the lighthouse and the Ferris wheel behind Patel. The scenery settles before play. Reduce Motion skips the menu movement.
 
@@ -73,7 +81,7 @@ Look for the lighthouse and the Ferris wheel behind Patel. The scenery settles b
 
 Open <b>Party Games → Game Night Lobby</b>. Up to eight players can scan one QR code on the same Wi-Fi. Switch games without reconnecting, then see who won the night.
 
-<p align="center"><a href="show/build40/Host.png"><img width="28%" src="show/build40/Host.png" alt="Choose a game"></a> <a href="show/build40/Recovery.png"><img width="28%" src="show/build40/Recovery.png" alt="Replace a phone"></a> <a href="show/build40/Ceremony.png"><img width="28%" src="show/build40/Ceremony.png" alt="Championship"></a></p>
+<p align="center"><a href="show/build45/Host.png"><img width="28%" src="show/build45/Host.png" alt="Choose a game"></a> <a href="show/build45/Recovery.png"><img width="28%" src="show/build45/Recovery.png" alt="Replace a phone"></a> <a href="show/build45/Ceremony.png"><img width="28%" src="show/build45/Ceremony.png" alt="Championship"></a></p>
 
 Lost a phone? The host can issue a one-use QR code for 90 seconds so you keep your seat and points. Disconnected screens hide player details. Spectators can reconnect without interrupting a turn.
 
@@ -85,7 +93,7 @@ If the host takes a call, the timer pauses. Keep the same tab open to resume you
 
 Choose **Party Games → Tater Bowl → Host a room**. Everyone sees the question. Buzz first to type your answer. A miss gives another player a chance to steal. Each correct answer earns one point. The host can choose **Play too**.
 
-[See the host screen](show/build40/Patel-Bowl.png) · [See the guest buzzer](show/build40/Bowl-open.png)
+[See the host screen](show/build45/Patel-Bowl.png) · [See the guest buzzer](show/build45/Bowl-open.png)
 
 **iPhone host and Android guest?** Join the same trusted Wi-Fi. Allow local network access on the iPhone. Scan the host’s QR code on Android, open it in Chrome and tap **Ready**. No guest installation is required. Two automated Chrome guests completed a full quiz. Testing on a physical iPhone and Android pair is still pending.
 
